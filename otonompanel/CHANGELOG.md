@@ -1,5 +1,16 @@
 # Değişiklikler
 
+## 0.9.5 (Beta, 29 Kasım 2026)
+- Oda kartları yenilendi (tablet ve bilgisayar): simge, oda adı ve ışık düğmesi yan yana; kartlar kısaldı, daha çok
+  oda sığar.
+- Medya: parçası bittiği hâlde "çalıyor" görünen oynatıcılar (ör. Alexa) artık boşta gösterilir.
+- Medya: oynatıcı listesine (Düzenle) ana ekranda kartı olmayan bir oynatıcı eklenip çıkarılabilir.
+- Medya: ana ekran medya kartında oynatıcı seçici tek satıra sığar.
+- Robot süpürge haritası düzenleme modunda 90° adımlarla döndürülebilir.
+- iPad'de ana ekrana eklenmiş panelde üst çubuk durum çubuğunun altında başlar.
+- Ekran koruyucu: iki sütunlu düzende yazdığın metin ortalanır.
+- Düzeltme: açma-kapama düğmelerinin topu bazı listelerde düğmenin dışına taşıyordu.
+
 ## 0.9.4 (Beta, 28 Kasım 2026)
 - Telefon görünümü: panel telefonda tek sütun açılır, aşağı kaydırarak kullanılır; pencereler ekranı kaplar.
 - Başka bir cihazda aç: Ayarlar'daki QR kodu telefonla okut, panel orada açılsın. QR, Home Assistant'ın evdeki IP
