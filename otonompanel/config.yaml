@@ -3,10 +3,10 @@
 # 19 ve 20 Kasım 2026). Sürüm her yayında artar; HA kullanıcıya "güncelleme var" der.
 # homeassistant: en düşük HA sürümü. Panel yerleşimi ve lisansı HA'nın frontend/*_system_data komutlarıyla saklar;
 # bu komutlar HA 2025.12.0'da geldi (homeassistant/components/frontend/storage.py, 2025.11.0'da yok).
-# Beta (Doğan, 21 Kasım 2026): OtonomPanel beta olarak yayınlanır; mağazadaki adı ve kenar çubuğundaki adı "(Beta)"
-# taşır, betadan çıkınca ikisinden de kaldırılır. İlk yayın 0.9.0 (Doğan'ın kararı); betadan çıkış 1.0.0.
+# Beta (21 Kasım 2026): OtonomPanel beta olarak yayınlanır; mağazadaki adı ve kenar çubuğundaki adı "(Beta)"
+# taşır, betadan çıkınca ikisinden de kaldırılır. İlk yayın 0.9.0 (proje kararı); betadan çıkış 1.0.0.
 name: OtonomPanel (Beta)
-version: "0.9.5"
+version: "0.9.6"
 image: "ghcr.io/hdakinn/otonompanel"
 slug: otonompanel
 description: Tablet için kendiliğinden kurulan ev paneli (Lite ücretsiz, Pro yakında)
