@@ -13,7 +13,7 @@
   <title>OtonomPanel kurulum yardımcısı</title>
   <style>/*
  * sihirbaz.css - Kurulum yardımcısının görünümü (panelin sakin, sıcak tonlarıyla)
- * Yazar: Doğan (OtonomPanel). Dış yazı tipi yok; bilgisayarın açık / koyu ayarına uyar.
+ * Yazar: OtonomEv (OtonomPanel). Dış yazı tipi yok; bilgisayarın açık / koyu ayarına uyar.
  */
 :root {
   --bg: #161615; --surface: #201f1d; --surface-2: #2a2825; --border: rgba(235, 229, 218, 0.08);
@@ -224,11 +224,11 @@ input:focus-visible, .dugme:focus-visible, a:focus-visible { outline: 2px solid 
   </main>
   <script>(() => {
 'use strict';
-const KURULUM = Object.freeze({"surum": "0.9.5", "appId": "0d208a70_otonompanel", "repositoryUrl": "https://github.com/hdakinn/otonompanel", "yayin": true});
+const KURULUM = Object.freeze({"surum": "0.9.6", "appId": "0d208a70_otonompanel", "repositoryUrl": "https://github.com/hdakinn/otonompanel", "yayin": true});
 /**
  * qr.js - QR kodu üretici (bayt kipi, hata düzeltme düzeyi M, sürüm 1-10)
  * ========================================================================
- * Yazar: Doğan (OtonomPanel)
+ * Yazar: OtonomEv (OtonomPanel)
  *
  * Tabletin açacağı adresi göstermek için: panelin kurulum sihirbazı ve Ayarlar (ui/tablet_qr.js) ile Windows kurulum
  * yardımcısı aynı dosyayı kullanır. ISO/IEC 18004'e göre sıfırdan yazıldı; dış kütüphane yok, internetten bir şey
@@ -560,7 +560,7 @@ function qrToSvg(qr, { border = 4, dark = '#111', light = '#fff', title = '' } =
 /**
  * sihirbaz_mantik.js - Kurulum yardımcısının saf mantığı (adres doğrulama ve bağlantılar)
  * =====================================================================================
- * Yazar: Doğan (OtonomPanel)
+ * Yazar: OtonomEv (OtonomPanel)
  *
  * - HA adresini düzenler: şema yoksa http://, port yoksa (http'de) 8123; yol, sorgu ve parça atılır.
  * - HA'nın kendi "My" yönlendirmesiyle App sayfası bağlantısı: /_my_redirect/supervisor_app?app=…&repository_url=…
@@ -659,7 +659,7 @@ const probeUrl = haUrl => `${haUrl}/manifest.json`;
 /**
  * sihirbaz_ui.js - Kurulum yardımcısının sayfa bağlantıları (DOM)
  * ==============================================================
- * Yazar: Doğan (OtonomPanel)
+ * Yazar: OtonomEv (OtonomPanel)
  *
  * qr.js ve sihirbaz_mantik.js ile aynı kapsamda çalışır (dev/kurulum_paketle.py hepsini tek betikte birleştirir).
  * KURULUM: paketleyicinin gömdüğü ayarlar { surum, appId, repositoryUrl, yayin }.

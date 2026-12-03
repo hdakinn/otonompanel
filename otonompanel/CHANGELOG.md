@@ -1,5 +1,11 @@
 # Değişiklikler
 
+## 0.9.6 (Beta, 2 Aralık 2026)
+- Robot süpürge haritası alana sığar: resmin boş kenarları kırpılır, harita büyük görünür. Köşedeki ↻ düğmesiyle
+  döndürülür (90°, 180°, 270° ya da otomatik: dikey harita yatay alanda kendiliğinden döner).
+- Uzun oda adları iki satıra sarılır, kesilmez.
+- Düzeltme: harita resmi başka bir adresten geliyorsa kırpma yapılmaz, harita eskisi gibi gösterilir.
+
 ## 0.9.5 (Beta, 29 Kasım 2026)
 - Oda kartları yenilendi (tablet ve bilgisayar): simge, oda adı ve ışık düğmesi yan yana; kartlar kısaldı, daha çok
   oda sığar.
