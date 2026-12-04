@@ -1,5 +1,10 @@
 # Değişiklikler
 
+## 0.9.9 (Beta, 4 Aralık 2026)
+- Pro'yu keşfet: Pro penceresi yenilendi. Üç başlık (Evdeki bütün ekranlar, İletişim, Evinin kendisi), örnek evden kısa sessiz önizlemeler; tam liste "Lite ve Pro'yu karşılaştır" bölümünde.
+- Pro henüz satışta değil; Pro özellikleri satış başlayınca açılır.
+- Pro: Mutfak zamanlayıcısı bitince panelin açık olduğu cihazın hoparlöründen uyarı sesi çalar; uyarı kapatılınca susar.
+
 ## 0.9.8 (Beta, 4 Aralık 2026)
 - Oda penceresinde ışığın kartını yana sürükleyerek parlaklığını ayarlarsın; en sola çekmek ışığı kapatır.
 - Oda penceresinde Düzenle ve Kapat simgeye döndü; sıcaklık ve nem daha büyük ve simgeli.
