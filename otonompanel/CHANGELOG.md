@@ -1,5 +1,18 @@
 # Değişiklikler
 
+## 0.9.7 (Beta, 4 Aralık 2026)
+- Yazılar duvar tabletinde uzaktan daha rahat okunur: sıcaklık, nem ve cihaz durumu yazıları koyulaştı.
+- "Cihaz/kart ekle": cihazların yanında özel kartlar da eklenir.
+- Kalan süre kartı: sayaçlar ve çamaşır, bulaşık makinesinin bitişi; çalışan sayaçlar ekran koruyucuda da görünür.
+- Kapı zili ya da seçtiğin sensör tetiklenince kamera ekranın ortasında açılır.
+- Güvenlik sayfasında güvenlikle ilgisi olmayan sensörler (ör. makine kapısı) listelenmez; düzenlemede geri eklenebilir.
+- Kamera bağlantısı koparsa son görüntü saatiyle kalır; doğru alarm kodundan sonra eski hata yazısı kalkar.
+- Pro henüz satışta değil; aşağıdaki Pro özellikleri geliştirildi ve panelde çalışıyor, satış başlayınca açılır.
+- Pro: Mutfak zamanlayıcısı. Süre Home Assistant'ta tutulur, bütün tabletlerde aynı görünür; bitince ekranda uyarı çıkar.
+- Pro: Robot süpürge Bakım paneli (fırça, filtre, sensör ömrü); kapı zili penceresinde kilit düğmesi ve kapanma süresi.
+- Hazır Medya sayfası, 7 gün ve daha uzun grafik, birden çok özel sayfa ya da 8'den çok kart Pro'dadır. Hiçbir ayar silinmez. Lite yayımlandıktan sonra Lite'ta olan bir özellik Pro'ya taşınmaz.
+- Uzun oda adları sığmazsa küçülüp üç satıra sarılır; Esc ile kapanan pencereden sonra odak açan düğmeye döner; gece ekran koruyucusundaki ipucu daha okunur.
+
 ## 0.9.6 (Beta, 2 Aralık 2026)
 - Robot süpürge haritası alana sığar: resmin boş kenarları kırpılır, harita büyük görünür. Köşedeki ↻ düğmesiyle
   döndürülür (90°, 180°, 270° ya da otomatik: dikey harita yatay alanda kendiliğinden döner).

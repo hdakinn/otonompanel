@@ -37,7 +37,7 @@ Evdeki bütün tabletler aynı paneli görür; panelde yapılan düzenleme hepsi
 Panel **Lite** olarak ücretsizdir: kurulum, bütün cihaz kartları ve pencereleri, ana ekran, şablon sayfalar
 (Robot Süpürge, Medya, Güvenlik), 1 özel sayfa, alarm, kilit, kamera, panel kilidi, ekran koruyucu.
 
-**Pro** henüz satışta değil; satışa çıktığında tek seferlik lisansla açılacak: sınırsız özel sayfa, Home Assistant etiketiyle sayfa, enerji akışı, 30 gün ve
+**Pro** henüz satışta değil; satışa çıktığında lisansla açılacak: sınırsız özel sayfa, Home Assistant etiketiyle sayfa, enerji akışı, 30 gün ve
 1 yıl grafik, canlı grafik, başka odada çalma, grubun sesi, medya kısayolları, kartta görünen kaynaklar, panel
 otomasyonları, uzun basma ve çift dokunma, koşullu kart, ek temalar, canlı hava arka planı, ekran koruyucuyu
 özelleştirme, tablete özel görünüm.
