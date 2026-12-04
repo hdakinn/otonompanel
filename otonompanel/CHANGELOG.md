@@ -1,5 +1,14 @@
 # Değişiklikler
 
+## 0.9.8 (Beta, 4 Aralık 2026)
+- Oda penceresinde ışığın kartını yana sürükleyerek parlaklığını ayarlarsın; en sola çekmek ışığı kapatır.
+- Oda penceresinde Düzenle ve Kapat simgeye döndü; sıcaklık ve nem daha büyük ve simgeli.
+- "Oynatıcıları düzenle" penceresinde oynatıcılara ad verebilirsin; boş bırakırsan Home Assistant'taki ad kullanılır.
+- Alarm bileşeninde gösterilecek alarm panelini seçebilirsin. Panele ulaşılamıyorsa evdeki başka bir alarm paneli önerilir.
+- Robot süpürge: bakım isteyen parçaların uyarısı Lite'ta da görünür. Bütün parçaların kalan ömrü Pro'daki ayrıntılı bakım panelindedir.
+- Pro henüz satışta değil; Pro özellikleri satış başlayınca açılır.
+- Pro: Mutfak zamanlayıcısı boştayken 5, 10, 15 dk ve adlı zamanlayıcı düğmeleri daha büyük ve düzenli.
+
 ## 0.9.7 (Beta, 4 Aralık 2026)
 - Yazılar duvar tabletinde uzaktan daha rahat okunur: sıcaklık, nem ve cihaz durumu yazıları koyulaştı.
 - "Cihaz/kart ekle": cihazların yanında özel kartlar da eklenir.
