@@ -1,5 +1,8 @@
 # Değişiklikler
 
+## 0.9.11 (Beta, 5 Aralık 2026)
+- Pro penceresi daha düzenli: özellik etiketleri her kartta aynı hizadan başlar, tüm özellikler listesinin başlıkları belirgin; bekleme listesindeysen bu açıkça görünür.
+
 ## 0.9.10 (Beta, 4 Aralık 2026)
 - Düzeltme: mutfak zamanlayıcısı bitince uyarı penceresi ve ses bazen çıkmıyordu (Home Assistant zamanlayıcıyı bitişte hemen kapattığında).
 - Pro'yu keşfet: önizlemeler daha net ve dokununca ekranın ortasında büyük oynar; yeni başlık "3D ev" (geliştirmede).
