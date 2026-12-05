@@ -85,8 +85,7 @@ otomasyonları, uzun basma ve çift dokunma, koşullu kart, ek temalar, canlı h
 ## Bilinen sınırlar
 - Home Assistant doğrudan HTTPS (kendi sertifikası) ile çalışıyorsa varsayılan iç adres `http://homeassistant:8123`
   çalışmaz; `ha_adresi` seçeneğini düzeltin.
-- Home Assistant Container ya da Core kurulumlarında uygulama yoktur: panel `/config/www/otonompanel/` klasörüne
-  kopyalanır ve `http://HA-ADRESİ:8123/local/otonompanel/index.html` adresinden açılır.
+- Home Assistant Container ya da Core kurulumları desteklenmez (uygulama mağazası gerekir).
 
 ## Lisans
 OtonomPanel'in kullanım koşulları ve Pro lisansı: [otonomev.com](https://otonomev.com).

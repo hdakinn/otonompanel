@@ -12,8 +12,7 @@ Lite ücretsiz ve süresizdir; Pro yakında. OtonomPanel şu anda **beta** sür�
 3. Kenar çubuğundaki **OtonomPanel (Beta)**'yı açın; kurulum sihirbazı karşılar.
 
 Tablet bağlantısı ve QR kodu için: **OtonomPanel-Kurulum.html** dosyasını (bu depoda) bilgisayarınıza indirip açın.
-Uygulama mağazası olmayan kurulumlar (Home Assistant Container, Core) için Windows kurulum programı
-**OtonomPanel-Kurulum.exe**, [Sürümler](https://github.com/hdakinn/otonompanel/releases) sayfasındadır.
+Home Assistant Container ve Core kurulumları desteklenmez (uygulama mağazası gerekir).
 
 Gereksinim: Home Assistant 2025.12 ya da üstü, Home Assistant OS ya da Supervised.
 
