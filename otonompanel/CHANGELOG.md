@@ -1,5 +1,9 @@
 # Değişiklikler
 
+## 0.9.10 (Beta, 4 Aralık 2026)
+- Düzeltme: mutfak zamanlayıcısı bitince uyarı penceresi ve ses bazen çıkmıyordu (Home Assistant zamanlayıcıyı bitişte hemen kapattığında).
+- Pro'yu keşfet: önizlemeler daha net ve dokununca ekranın ortasında büyük oynar; yeni başlık "3D ev" (geliştirmede).
+
 ## 0.9.9 (Beta, 4 Aralık 2026)
 - Pro'yu keşfet: Pro penceresi yenilendi. Üç başlık (Evdeki bütün ekranlar, İletişim, Evinin kendisi), örnek evden kısa sessiz önizlemeler; tam liste "Lite ve Pro'yu karşılaştır" bölümünde.
 - Pro henüz satışta değil; Pro özellikleri satış başlayınca açılır.
