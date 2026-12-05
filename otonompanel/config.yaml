@@ -5,12 +5,13 @@
 # bu komutlar HA 2025.12.0'da geldi (homeassistant/components/frontend/storage.py, 2025.11.0'da yok).
 # Beta (21 Kasım 2026): OtonomPanel beta olarak yayınlanır; mağazadaki adı ve kenar çubuğundaki adı "(Beta)"
 # taşır, betadan çıkınca ikisinden de kaldırılır. İlk yayın 0.9.0 (proje kararı); betadan çıkış 1.0.0.
-name: OtonomPanel (Beta)
-version: "0.9.11"
+# YÖN-508/517 (5 Aralık 2026): Lite 1.0.0 ile "(Beta)" kalktı (KVKK 5 Ara 09:40, B).
+name: OtonomPanel
+version: "1.0.0"
 image: "ghcr.io/hdakinn/otonompanel"
 slug: otonompanel
 description: Tablet için kendiliğinden kurulan ev paneli (Lite ücretsiz, Pro yakında)
-url: https://otonomev.com
+url: https://otonomev.com/otonompanel/
 homeassistant: "2025.12.0"
 arch:
   - aarch64
@@ -25,7 +26,7 @@ ports_description:
 ingress: true
 ingress_port: 8099
 panel_icon: mdi:tablet-dashboard
-panel_title: OtonomPanel (Beta)
+panel_title: OtonomPanel
 watchdog: tcp://[HOST]:[PORT:8098]
 options:
   ha_adresi: http://homeassistant:8123

@@ -10,7 +10,7 @@ yalnızca panel dosyalarını sunar ve Home Assistant girişini tabletlere taş�
 
 ## Kurulum
 1. Uygulamayı kurun (**Kurulum**) ve başlatın (**Başlat**). **Kenar çubuğunda göster** açık kalsın.
-2. Kenar çubuğundaki **OtonomPanel (Beta)**'yı açın ya da bir tarayıcıda `http://HA-ADRESİ:8098` adresine gidin.
+2. Kenar çubuğundaki **OtonomPanel**'i açın ya da bir tarayıcıda `http://HA-ADRESİ:8098` adresine gidin.
 3. **Home Assistant ile giriş yap**'a basın, **yönetici** kullanıcınızla girin. Kurulum yardımcısı evi tarar,
    cihazları odalara yerleştirir ve paneli Home Assistant'a kaydeder (bu adım için yönetici gerekir).
 
@@ -81,6 +81,9 @@ otomasyonları, uzun basma ve çift dokunma, koşullu kart, ek temalar, canlı h
 - **Giriş sonrası "Oturum kapandı":** tablet kullanıcısı devre dışı ya da oturum Home Assistant'ta kapatılmış;
   yeniden giriş yapın.
 - Tabletlerin uyarı ve hataları bu uygulamanın **Günlük** sekmesine yazılır.
+- **Yardım:** panelde Ayarlar → Gelişmiş → **Destek ve sorun bildir**; ayrıca OtonomEv Forum'daki
+  [OtonomPanel başlığında](https://otonomev.com/forum/otonompanel/) sorabilirsiniz. Kılavuz:
+  [otonomev.com/otonompanel/kilavuz](https://otonomev.com/otonompanel/kilavuz/).
 
 ## Bilinen sınırlar
 - Home Assistant doğrudan HTTPS (kendi sertifikası) ile çalışıyorsa varsayılan iç adres `http://homeassistant:8123`
@@ -88,4 +91,4 @@ otomasyonları, uzun basma ve çift dokunma, koşullu kart, ek temalar, canlı h
 - Home Assistant Container ya da Core kurulumları desteklenmez (uygulama mağazası gerekir).
 
 ## Lisans
-OtonomPanel'in kullanım koşulları ve Pro lisansı: [otonomev.com](https://otonomev.com).
+OtonomPanel'in kullanım koşulları ve Pro lisansı: [otonomev.com/otonompanel/kosullar](https://otonomev.com/otonompanel/kosullar/).
