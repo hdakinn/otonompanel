@@ -1,5 +1,8 @@
 # Değişiklikler
 
+## 1.0.0 (9 Aralık 2026)
+- OtonomPanel betadan çıktı: Lite 1.0.0. Yeni özellik yok; ad ve sürüm değişti. Bu sürümden itibaren Lite'ta olan bir özellik sonradan ücretli yapılmaz ve Pro'ya taşınmaz.
+
 ## 0.9.11 (Beta, 5 Aralık 2026)
 - Pro penceresi daha düzenli: özellik etiketleri her kartta aynı hizadan başlar, tüm özellikler listesinin başlıkları belirgin; bekleme listesindeysen bu açıkça görünür.
 
