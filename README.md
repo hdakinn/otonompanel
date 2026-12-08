@@ -14,7 +14,7 @@ Lite ücretsiz ve süresizdir; Pro yakında.
 Tablet bağlantısı ve QR kodu için: **OtonomPanel-Kurulum.html** dosyasını (bu depoda) bilgisayarınıza indirip açın.
 Home Assistant Container ve Core kurulumları desteklenmez (uygulama mağazası gerekir).
 
-Gereksinim: Home Assistant 2025.12 ya da üstü, Home Assistant OS ya da Supervised.
+Gereksinim: Home Assistant 2025.12 ya da üstü, Home Assistant OS (uygulama mağazası olan kurulum). Supervised kurulumunu Home Assistant artık desteklemiyor.
 
 ## Uygulamalar
 | Uygulama | Açıklama |
