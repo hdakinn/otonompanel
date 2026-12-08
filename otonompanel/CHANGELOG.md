@@ -1,5 +1,18 @@
 # Değişiklikler
 
+## 1.0.1 (8 Aralık 2026)
+- Ayarlar → Gelişmiş: Performans modu. Açılınca bütün animasyonlar durur; yavaş tabletlerde panel daha akıcı çalışır.
+- Ayarlar → Gelişmiş: Açılış sayfasına dön. Dokunulmayınca panel bu cihazın açılış sayfasına döner; süreyi seçebilir ya da kapatabilirsin (varsayılan 2 dk).
+- Kapı zili ya da sensör penceresinin ekranda kalma süresini Lite'ta da seçebilirsin: 5 saniyeden kapatılana kadar.
+- Hava durumu kurulu değilse kart, Home Assistant'ta nasıl kurulacağını anlatır ve kurulum sayfasını açar.
+- Güvenlik sayfasındaki kartları silebilirsin; '+ Kart ekle' ile geri gelir.
+- Ekran koruyucuda 'Hareketle uyan' seçimi Kaydet'ten sonra kaybolmuyor.
+- Kart eklerken aradığın cihaz panelde zaten varsa ya da eklenemiyorsa nedeni yazılır.
+- Robot süpürge sayfasında Bakım listesi kartın altında; harita büyükken boşluk kalmaz.
+- Alçak yatay ekranlarda alt not ekrana tam sığar.
+- Pro bekleme listesi kartı daha okunaklı: listedekilere özel lansman fiyatı.
+- Lisans ve koşullar 2026-12-08.1: bir entegrasyonun cihaz görselini doğrudan internet adresiyle verdiği durumu açıklayan paragraf eklendi; panelin davranışı değişmedi.
+
 ## 1.0.0 (9 Aralık 2026)
 - OtonomPanel betadan çıktı: Lite 1.0.0. Yeni özellik yok; ad ve sürüm değişti. Bu sürümden itibaren Lite'ta olan bir özellik sonradan ücretli yapılmaz ve Pro'ya taşınmaz.
 
