@@ -1,5 +1,16 @@
 # Değişiklikler
 
+## 1.0.2 (9 Aralık 2026)
+- Düzenleme modunda sayfa başlığını değiştirebilir ya da gizleyebilirsin; menüdeki ad değişmez.
+- Robot süpürge haritasının boyutunu düzenleme modunda seçebilirsin: Küçük, Orta, Büyük.
+- Kalan süre kartında her sayacın adını ve türünü (çamaşır, bulaşık, kurutma makinesi, fırın…) ayarlayabilirsin; tür kendiliğinden tahmin edilir.
+- Çalışan makine kartta canlı çizimle görünür; Performans modunda durur.
+- Kalan süreyi dakika olarak bildiren makineler de Kalan süre kartında görünür.
+- Enerji ve kişi kartları, Home Assistant'ta ayar eksikse ne yapacağını anlatır ve ilgili ayar sayfasını açar.
+- Mutfak zamanlayıcısını ilk kez hazırlamak için gereken yönetici notu daha açık.
+- Aynı cihazı birden fazla odaya ya da bölüme ekleyebilirsin; her kopyanın adı ve ayarı ayrıdır, silinen kopya asıl kartı etkilemez.
+- Lisans ve koşullar 2026-12-08.2: sürüm haberi açıksa sunucunun yalnız günlük toplam istek sayısını tuttuğu yazıldı.
+
 ## 1.0.1 (8 Aralık 2026)
 - Ayarlar → Gelişmiş: Performans modu. Açılınca bütün animasyonlar durur; yavaş tabletlerde panel daha akıcı çalışır.
 - Ayarlar → Gelişmiş: Açılış sayfasına dön. Dokunulmayınca panel bu cihazın açılış sayfasına döner; süreyi seçebilir ya da kapatabilirsin (varsayılan 2 dk).
