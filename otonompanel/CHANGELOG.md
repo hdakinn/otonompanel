@@ -1,5 +1,12 @@
 # Değişiklikler
 
+## 1.0.3 (14 Aralık 2026)
+- Ayarlar → Gelişmiş → Yedekle ve geri yükle: panelin yerleşimini ve bu tabletin görünüm ayarlarını bir dosyaya indirebilir, sonra geri yükleyebilirsin. Dosya cihazında kalır, hiçbir yere gönderilmez; panel kilidi PIN'i yedeğe girmez. Dosyada odalarının ve cihazlarının adları bulunur; paylaşırken dikkat et.
+- Kurulum sihirbazında odası olmayan cihazlara oda seçebilirsin; yalnız paneldeki yeri değişir, Home Assistant'taki ayar aynı kalır.
+- Otomasyonlar'da yeni 'Telefona bildirim' hazır şablonları: mutfak zamanlayıcısında telefonda geri sayım, kapı zili çalınca kameralı bildirim, evden çıkınca açık kalanlar. Onayınla Home Assistant'a 'OtonomPanel' adlı bir otomasyon olarak kurulur; istediğin an kaldırabilirsin.
+- Bildirimler Home Assistant mobil uygulamasının bildirim yoluyla gider; OtonomEv'e bir şey gitmez.
+- Lisans ve koşullar 2026-12-10.1: hazır otomasyon şablonları maddesi eklendi.
+
 ## 1.0.2 (9 Aralık 2026)
 - Düzenleme modunda sayfa başlığını değiştirebilir ya da gizleyebilirsin; menüdeki ad değişmez.
 - Robot süpürge haritasının boyutunu düzenleme modunda seçebilirsin: Küçük, Orta, Büyük.
