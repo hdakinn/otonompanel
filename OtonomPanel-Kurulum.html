@@ -224,7 +224,7 @@ input:focus-visible, .dugme:focus-visible, a:focus-visible { outline: 2px solid 
   </main>
   <script>(() => {
 'use strict';
-const KURULUM = Object.freeze({"surum": "1.0.3", "appId": "0d208a70_otonompanel", "repositoryUrl": "https://github.com/hdakinn/otonompanel", "yayin": true});
+const KURULUM = Object.freeze({"surum": "1.0.4", "appId": "0d208a70_otonompanel", "repositoryUrl": "https://github.com/hdakinn/otonompanel", "yayin": true});
 /**
  * qr.js - QR kodu üretici (bayt kipi, hata düzeltme düzeyi M, sürüm 1-10)
  * ========================================================================
@@ -515,7 +515,7 @@ function penalty(modules, size) {
 function encodeQr(text, { mask = null } = {}) {
   const bytes = Array.from(new TextEncoder().encode(String(text ?? '')));
   const version = pickVersion(bytes.length);
-  if (!version) throw new RangeError(`QR için metin çok uzun: ${bytes.length} bayt (en çok 213)`);
+  if (!version) throw new RangeError(`QR için metin çok uzun: ${bytes.length} bayt (en çok 213)`); // dil-ok: geliştirici hatası (günlüğe gider)
   const codewords = interleave(encodeData(bytes, version), version);
   const base = buildBase(version, codewords);
   const candidates = mask === null ? [0, 1, 2, 3, 4, 5, 6, 7] : [mask];
@@ -678,6 +678,38 @@ const $$ = sel => [...document.querySelectorAll(sel)];
 
 const state = { ha: null, tabletHost: '', probeSeq: 0 };
 
+// ---- Dil (YÖN-681, 10 Aralık 2026) ----------------------------------------------------------------------------
+// Sayfa Türkçe yazılıdır; bilgisayarın dili Türkçe değilse metinler aşağıdaki İngilizce karşılıklarıyla değişir.
+// T: sayfadaki öğelerin içeriği (boşluklar sadeleştirilerek eşleşir), M: betik iletileri (Türkçe metin kimliktir).
+const DIL = String(navigator.language || '').toLowerCase().startsWith('tr') ? 'tr' : 'en';
+const CEVIRI = {"T": {"OtonomPanel kurulumu": "OtonomPanel setup", "Home Assistant adresin": "Your Home Assistant address", "OtonomPanel uygulamasını kur": "Install the OtonomPanel app", "Paneli kur": "Set up the panel", "Paneli Home Assistant'a kopyala": "Copy the panel to Home Assistant", "Tableti bağla": "Connect the tablet", "Pro (isteğe bağlı)": "Pro (optional)", "Bu sayfa yalnız bilgisayarında çalışır. Hiçbir bilgiyi internete göndermez. <span class=\"surum\" data-surum></span>": "This page runs only on your computer. It sends nothing to the internet. <span class=\"surum\" data-surum></span>", "Yayın öncesi sürüm: OtonomPanel henüz uygulama mağazasında yok. Kurulum yerel klasörden yapılır (2. adım).": "Pre-release version: OtonomPanel isn't in the app store yet. It's installed from a local folder (step 2).", "Tarayıcıda Home Assistant'ı hangi adresle açıyorsan onu yaz. Home Assistant 2025.12 ya da üstü gerekir.": "Enter the address you use to open Home Assistant in your browser. Home Assistant 2025.12 or later is required.", "<b>Kurulum</b>'a, sonra <b>Başlat</b>'a bas. <b>Kenar çubuğunda göster</b> açık kalsın.": "Click <b>Install</b>, then <b>Start</b>. Leave <b>Show in sidebar</b> turned on.", "Kenar çubuğundaki <b>OtonomPanel (Beta)</b>'dan da açılır.": "You can also open it from <b>OtonomPanel</b> in the sidebar.", "Android tabletler \".local\" adını çoğu zaman bulamaz. Home Assistant'ın IP adresini yaz (Home Assistant'ta Ayarlar → Sistem → Ağ):": "Android tablets often can't resolve \".local\" names. Enter Home Assistant's IP address (in Home Assistant: Settings → System → Network):", "Bu adres ev dışından erişim adresine benziyor. Panel ev ağından açılır (8098 portu internete açılmaz): Home Assistant'ın evdeki IP adresini yaz.": "This looks like a remote-access address. The panel opens on your home network (port 8098 isn't exposed to the internet): enter Home Assistant's local IP address.", "Panel Lite olarak ücretsiz çalışır. Pro'yu <b>14 gün ücretsiz</b> denemek ya da lisans anahtarını girmek için panelde <b>Ayarlar → Sürüm</b>'e dokun. Lisans evin tamamı içindir; bütün tabletlerde geçer.": "The panel runs free as Lite. To try Pro <b>free for 14 days</b> or enter a license key, tap <b>Settings → Edition</b> in the panel. A license covers the whole home and works on every tablet.", "Açılan sayfada \"Uygulama deposu eklensin mi?\" sorusuna <b>Ekle</b> de.": "On the page that opens, answer <b>Add</b> when asked to add the app repository.", "Home Assistant'ta <b>Samba share</b> uygulamasını kur ve başlat (dosya paylaşımı).": "In Home Assistant, install and start the <b>Samba share</b> app (file sharing).", "Windows Dosya Gezgini'nin adres çubuğuna <code data-samba></code> yaz.": "Type <code data-samba></code> into the address bar of Windows File Explorer.", "OtonomPanel paketindeki <b>otonompanel</b> klasörünü bu klasöre kopyala.": "Copy the <b>otonompanel</b> folder from the OtonomPanel package into this folder.", "Ayarlar → Uygulamalar → <b>Uygulama mağazası</b>'nda sağ üstteki menüden <b>Güncellemeleri kontrol et</b>'e bas: OtonomPanel <b>Local apps</b> bölümünde görünür.": "In Settings → Apps → <b>App store</b>, choose <b>Check for updates</b> from the menu at the top right: OtonomPanel appears under <b>Local apps</b>.", "<b>Home Assistant ile giriş yap</b>'a bas, <b>yönetici</b> kullanıcınla gir.": "Click <b>Sign in with Home Assistant</b> and sign in with your <b>administrator</b> user.", "Kurulum evini tarar ve paneli hazırlar; istediğin cihazları seç, kaydet.": "Setup scans your home and prepares the panel; choose the devices you want and save.", "OtonomPanel paketindeki <b>panel</b> klasörünün içindekileri Home Assistant'ın yapılandırma klasöründe <code>www/otonompanel/</code> altına kopyala.": "Copy the contents of the <b>panel</b> folder from the OtonomPanel package into <code>www/otonompanel/</code> in Home Assistant's configuration folder.", "<code>www</code> klasörünü yeni açtıysan Home Assistant'ı bir kez yeniden başlat.": "If you just created the <code>www</code> folder, restart Home Assistant once.", "Paneli aç, <b>yönetici</b> kullanıcınla gir; kurulum evini tarar.": "Open the panel and sign in with your <b>administrator</b> user; setup scans your home.", "Home Assistant'ta tablet için ayrı bir kullanıcı aç. <b>Yönetici yapma.</b> <a data-kullanici-bag target=\"_blank\" rel=\"noopener noreferrer\">Kullanıcılar sayfası</a>": "In Home Assistant, create a separate user for the tablet. <b>Don't make it an administrator.</b> <a data-kullanici-bag target=\"_blank\" rel=\"noopener noreferrer\">Users page</a>", "Tablette bu adresi aç ya da kamerayla kodu okut, tablet kullanıcısıyla bir kez giriş yap.": "On the tablet, open this address or scan the code with the camera, then sign in once with the tablet user.", "Sayfayı ana ekrana ekle: Android'de Chrome menüsü → <b>Ana ekrana ekle</b>; iPad'de Safari'de Paylaş → <b>Ana Ekrana Ekle</b>. Panel oradan tam ekran açılır.": "Add the page to the home screen: on Android, Chrome menu → <b>Add to Home screen</b>; on iPad, Safari Share → <b>Add to Home Screen</b>. The panel then opens full screen from there.", "Tabletin ayarlarında ekranın kapanma süresini uzat (ya da şarjdayken açık kalsın).": "In the tablet's settings, lengthen the screen timeout (or keep it on while charging).", "Home Assistant kurulum türü": "Home Assistant installation type", "Ayarlar menüsünde \"Uygulamalar\" var. Çoğu ev böyle (Raspberry Pi, Green, Yellow, sanal makine).": "The Settings menu has \"Apps\". Most homes are like this (Raspberry Pi, Green, Yellow, virtual machine).", "\"Uygulamalar\" menüsü yok. Panel Home Assistant'ın www klasörüne kopyalanır.": "There's no \"Apps\" menu. The panel is copied into Home Assistant's www folder.", "OtonomPanel'i Home Assistant'a ekle": "Add OtonomPanel to Home Assistant", "OtonomPanel uygulamasını aç": "Open the OtonomPanel app", "Paneli aç": "Open the panel", "Kullanıcılar sayfası": "Users page", "Bağlantıyı dene": "Test connection", "Kopyala": "Copy", "Sorun mu var? Home Assistant'ta OtonomPanel uygulamasının <b>Günlük</b> sekmesi tabletlerin hatalarını da gösterir.": "Having trouble? In Home Assistant, the OtonomPanel app's <b>Log</b> tab also shows the tablets' errors.", "OtonomPanel kurulum yardımcısı": "OtonomPanel setup helper", "Container ya da Core": "Container or Core", "ör. 192.168.1.20": "e.g. 192.168.1.20", "Tablet için IP adresi (isteğe bağlı)": "IP address for the tablet (optional)"}, "M": {"Adres QR için çok uzun.": "The address is too long for a QR code.", "Ulaşıldı: {url} yanıt veriyor.": "Reached: {url} is responding.", " Bilgisayar \".local\" adını bulamıyor olabilir; Home Assistant'ın IP adresini dene.": " Your computer may not resolve \".local\" names; try Home Assistant's IP address.", " Adresi, portu ve bilgisayarın aynı ağda olduğunu kontrol et.": " Check the address, the port, and that your computer is on the same network.", "Ulaşılamadı.": "Couldn't reach it.", "Kopyalandı": "Copied", "Seçildi: Ctrl+C": "Selected: Ctrl+C", "Sürüm {v}": "Version {v}", "Home Assistant adresini yaz.": "Enter the Home Assistant address.", "Adreste boşluk olamaz.": "The address can't contain spaces.", "Adreste makine adı ya da IP yok.": "The address has no host name or IP.", "Adrese kullanıcı adı ya da şifre yazma.": "Don't put a username or password in the address.", "Tablet adresi için yalnız IP ya da makine adı yaz (ör. 192.168.1.20).": "For the tablet address, enter only an IP or host name (e.g. 192.168.1.20).", "Adres anlaşılamadı. Örnek: http://192.168.1.20:8123": "Couldn't understand the address. Example: http://192.168.1.20:8123", "Adres http:// ya da https:// ile başlamalı.": "The address must start with http:// or https://.", "Deneniyor…": "Testing…", "Kopyala": "Copy"}}; // dil-ok
+const sade = html => String(html).replace(/=""/g, '').replace(/\s+/g, ' ').trim();
+/** Betik iletisi: Türkçe metin ya da İngilizce karşılığı; {ad} yer tutucuları doldurulur. */
+function msg(tr, vars) {
+  const text = DIL === 'en' ? (CEVIRI.M[tr] ?? tr) : tr;
+  return vars ? text.replace(/\{(\w+)\}/g, (a, k) => (k in vars ? String(vars[k]) : a)) : text;
+}
+function translatePage() {
+  if (DIL === 'tr') return;
+  document.documentElement.lang = 'en';
+  if (CEVIRI.T[document.title]) document.title = CEVIRI.T[document.title];
+  let n = 0;
+  for (const el of $$('h1, h2, p, li, legend, small, strong, a, button, footer')) {
+    const en = CEVIRI.T[sade(el.innerHTML)];
+    if (en !== undefined) { el.innerHTML = en; n++; }
+  }
+  for (const label of $$('label.ip-alan')) {
+    const tn = [...label.childNodes].find(x => x.nodeType === 3 && x.textContent.trim());
+    if (tn && CEVIRI.T[tn.textContent.trim()]) tn.textContent = `${CEVIRI.T[tn.textContent.trim()]} `;
+  }
+  for (const input of $$('[placeholder]')) {
+    const en = CEVIRI.T[input.getAttribute('placeholder')];
+    if (en) input.setAttribute('placeholder', en);
+  }
+  log.info('Sayfa İngilizceye çevrildi', { ogeler: n });
+}
+
+
 function setStatus(el, text, kind = '') {
   if (!el) return;
   el.textContent = text;
@@ -703,7 +735,7 @@ function refresh() {
   const status = $('#ha-durum');
   if (!result.ok) {
     state.ha = null;
-    setStatus(status, result.reason, 'kotu');
+    setStatus(status, msg(result.reason), 'kotu');
     for (const sel of ['[data-app-bag]', '[data-panel-bag]', '[data-www-bag]', '[data-kullanici-bag]']) setLink(sel, '');
     $('[data-tablet-adres]').textContent = '—';
     $('[data-qr]').innerHTML = '';
@@ -719,7 +751,7 @@ function refresh() {
 
   const ipInput = $('#tablet-ip');
   const host = normalizeTabletHost(ipInput.value, result.hostname);
-  setStatus($('[data-ip-durum]'), host.ok ? '' : host.reason, host.ok ? '' : 'kotu');
+  setStatus($('[data-ip-durum]'), host.ok ? '' : msg(host.reason), host.ok ? '' : 'kotu');
   const hostname = host.ok ? host.hostname : result.hostname;
   const givenIp = host.ok && hostname !== result.hostname;
   $('[data-mdns]').hidden = !isMdnsHostname(hostname);
@@ -743,7 +775,7 @@ function refresh() {
     $('[data-qr]').setAttribute('aria-label', `QR kodu: ${address}`);
   } catch (err) {
     log.warn('QR çizilemedi', err?.message);
-    $('[data-qr]').textContent = 'Adres QR için çok uzun.';
+    $('[data-qr]').textContent = msg('Adres QR için çok uzun.');
   }
   state.tabletAddress = address;
 }
@@ -755,21 +787,21 @@ async function probe() {
   if (!state.ha) return;
   const seq = ++state.probeSeq;
   const target = probeUrl(state.ha.url);
-  setStatus(status, 'Deneniyor…');
+  setStatus(status, msg('Deneniyor…'));
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), PROBE_TIMEOUT_MS);
   try {
     await fetch(target, { mode: 'no-cors', cache: 'no-store', signal: ctrl.signal, credentials: 'omit', referrerPolicy: 'no-referrer' });
     if (seq !== state.probeSeq) return;
     log.info('Home Assistant yanıt verdi', { target });
-    setStatus(status, `Ulaşıldı: ${state.ha.url} yanıt veriyor.`, 'iyi');
+    setStatus(status, msg('Ulaşıldı: {url} yanıt veriyor.', { url: state.ha.url }), 'iyi');
   } catch (err) {
     if (seq !== state.probeSeq) return;
     log.warn('Home Assistant yanıt vermedi', { target, error: err?.name || String(err) });
     const hint = isMdnsHostname(state.ha.hostname)
-      ? ' Bilgisayar ".local" adını bulamıyor olabilir; Home Assistant\'ın IP adresini dene.'
-      : ' Adresi, portu ve bilgisayarın aynı ağda olduğunu kontrol et.';
-    setStatus(status, `Ulaşılamadı.${hint}`, 'kotu');
+      ? msg(' Bilgisayar ".local" adını bulamıyor olabilir; Home Assistant\'ın IP adresini dene.')
+      : msg(' Adresi, portu ve bilgisayarın aynı ağda olduğunu kontrol et.');
+    setStatus(status, `${msg('Ulaşılamadı.')}${hint}`, 'kotu');
   } finally {
     clearTimeout(timer);
   }
@@ -789,20 +821,21 @@ async function copyAddress() {
   const button = $('[data-kopyala]');
   try {
     await navigator.clipboard.writeText(text);
-    button.textContent = 'Kopyalandı';
+    button.textContent = msg('Kopyalandı');
   } catch {
     // file:// sayfasında pano izni olmayabilir: adres seçilir, Ctrl+C ile kopyalanır
     const range = document.createRange();
     range.selectNodeContents($('[data-tablet-adres]'));
     getSelection().removeAllRanges();
     getSelection().addRange(range);
-    button.textContent = 'Seçildi: Ctrl+C';
+    button.textContent = msg('Seçildi: Ctrl+C');
   }
-  setTimeout(() => { button.textContent = 'Kopyala'; }, 2000);
+  setTimeout(() => { button.textContent = msg('Kopyala'); }, 2000);
 }
 
 function init() {
-  $('[data-surum]').textContent = `Sürüm ${KURULUM.surum}`;
+  translatePage();
+  $('[data-surum]').textContent = msg('Sürüm {v}', { v: KURULUM.surum });
   const release = KURULUM.yayin;
   $('[data-onyayin]').hidden = release;
   $('[data-yayin-yolu]').hidden = !release;
