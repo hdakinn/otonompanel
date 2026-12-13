@@ -1,5 +1,15 @@
 # Değişiklikler / Changelog
 
+## 1.0.5 (13 Aralık 2026)
+- Ayarlar → Gelişmiş → Destek ve geri bildirim: istersen "Geri bildirim ver" ile üç kısa soruyu cevaplayıp kısa bir not ekleyebilirsin. Tamamen isteğe bağlıdır; yalnız seçtiğin cevaplar, notun, panelin sürümü ve dili OtonomEv'e gider.
+- İngilizce arayüzde Türkçe kalan birkaç yazı düzeltildi (otomasyon uyarı mesajı, düzenleme bildirimleri, zamanlayıcı ve robot bakım süreleri).
+- Kullanım koşulları güncellendi (2026-12-12.1): sorumluluk bölümüne ürün sorumluluğu ve can/beden zararının saklı olduğu eklendi.
+
+*English:*
+- Settings → Advanced → Support and feedback: if you like, tap "Give feedback" to answer three short questions and add a short note. It's entirely optional; only the answers you chose, your note, and the panel's version and language are sent to OtonomEv.
+- Fixed a few texts that still appeared in Turkish in the English interface (automation alert message, edit notifications, timer and robot maintenance durations).
+- Terms of use updated (2026-12-12.1): the liability section now states that product liability and liability for death or personal injury are not limited.
+
 ## 1.0.4 (11 Aralık 2026)
 - Panel artık İngilizce de kullanılabilir. Dil Home Assistant'ın dilinden kendiliğinden seçilir: Home Assistant Türkçeyse panel Türkçe, başka bir dildeyse İngilizce açılır. Ayarlar → Gelişmiş → Dil'den Otomatik, Türkçe ya da English seçebilirsin; seçim evdeki bütün tabletlerde geçerli olur.
 - Dil seçimin yalnız kendi Home Assistant'ında saklanır, hiçbir yere gönderilmez.
