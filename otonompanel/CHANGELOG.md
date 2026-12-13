@@ -1,5 +1,11 @@
 # Değişiklikler / Changelog
 
+## 1.0.6 (14 Aralık 2026)
+- Düzenleme modunda ana ekrandaki odalar alanına eklenen bir cihaz × ile kaldırılamıyordu; düzeltildi.
+
+*English:*
+- In edit mode, a device added to the rooms area on the home screen couldn't be removed with ×; this is fixed.
+
 ## 1.0.5 (13 Aralık 2026)
 - Ayarlar → Gelişmiş → Destek ve geri bildirim: istersen "Geri bildirim ver" ile üç kısa soruyu cevaplayıp kısa bir not ekleyebilirsin. Tamamen isteğe bağlıdır; yalnız seçtiğin cevaplar, notun, panelin sürümü ve dili OtonomEv'e gider.
 - İngilizce arayüzde Türkçe kalan birkaç yazı düzeltildi (otomasyon uyarı mesajı, düzenleme bildirimleri, zamanlayıcı ve robot bakım süreleri).
