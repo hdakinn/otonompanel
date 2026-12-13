@@ -65,9 +65,12 @@ customization, and per-tablet views.
   the app's **Log** tab (use it when troubleshooting).
 
 ### Privacy and security
-- The dashboard doesn't need the internet to work and never sends data anywhere on its own. There are two optional exceptions:
-  - If you send a request yourself from Settings → Advanced → **Support and report a problem**, your message and the
+- The dashboard doesn't need the internet to work and never sends data anywhere on its own. There are three optional exceptions:
+  - If you send a request yourself from Settings → Advanced → **Support and feedback**, your message and the
     diagnostic info shown on screen are sent to OtonomEv. Device, room, and person names, addresses, passwords, and keys are not sent.
+  - If you tap **Give feedback** in the same section and then Send, only the answers you chose, your short note, and the
+    panel's version and language are sent to OtonomEv. Your name, email and details about your home aren't sent, and your
+    answer isn't linked to you.
   - If you turn on the Settings → Advanced → **Notify me about new versions** switch (off by default), the dashboard checks otonomev.com once a day
     and reads only the latest version number. It sends no information about your home or your installed version. If you
     installed it as an app, you don't need this: Home Assistant notifies you about updates itself.
@@ -89,7 +92,7 @@ customization, and per-tablet views.
 - **"Session ended" after signing in:** the tablet user has been disabled, or the session was revoked in Home Assistant.
   Sign in again.
 - Tablet warnings and errors are written to this app's **Log** tab.
-- **Help:** in the dashboard, go to Settings → Advanced → **Support and report a problem**. Guide:
+- **Help:** in the dashboard, go to Settings → Advanced → **Support and feedback**. Guide:
   [otonomev.com/en/otonompanel-guide](https://otonomev.com/en/otonompanel-guide/).
 
 ### Known limitations
@@ -165,9 +168,11 @@ otomasyonları, uzun basma ve çift dokunma, koşullu kart, ek temalar, canlı h
   uygulamanın **Günlük** sekmesine yazar (sorun ararken kullanın).
 
 ### Gizlilik ve güvenlik
-- Panel çalışmak için internete ihtiyaç duymaz ve kendiliğinden hiçbir yere veri göndermez. İki isteğe bağlı istisna:
-  - Ayarlar → Gelişmiş → **Destek ve sorun bildir** bölümünden kendiniz bir talep gönderirseniz yazdığınız mesaj ve ekranda
+- Panel çalışmak için internete ihtiyaç duymaz ve kendiliğinden hiçbir yere veri göndermez. Üç isteğe bağlı istisna:
+  - Ayarlar → Gelişmiş → **Destek ve geri bildirim** bölümünden kendiniz bir talep gönderirseniz yazdığınız mesaj ve ekranda
     gördüğünüz tanı bilgisi OtonomEv'e gider (cihaz, oda ve kişi adları, adresler, şifreler ve anahtarlar gitmez).
+  - Aynı bölümde **Geri bildirim ver**'e basıp Gönder'e basarsanız yalnız seçtiğiniz cevaplar, yazdığınız kısa not,
+    panelin sürümü ve dili OtonomEv'e gider. Adınız, e-postanız ve evinizle ilgili bilgi gitmez; cevap size bağlanmaz.
   - Ayarlar → Gelişmiş → **Yeni sürümleri haber ver** anahtarını açarsanız (kapalı gelir) panel günde bir kez otonomev.com'dan
     yalnız son sürüm numarasını okur; eviniz ya da kurulu sürümünüzle ilgili bilgi göndermez. Uygulama olarak
     kurduysanız buna gerek yoktur: güncellemeyi Home Assistant kendisi bildirir.
@@ -189,7 +194,7 @@ otomasyonları, uzun basma ve çift dokunma, koşullu kart, ek temalar, canlı h
 - **Giriş sonrası "Oturum kapandı":** tablet kullanıcısı devre dışı ya da oturum Home Assistant'ta kapatılmış;
   yeniden giriş yapın.
 - Tabletlerin uyarı ve hataları bu uygulamanın **Günlük** sekmesine yazılır.
-- **Yardım:** panelde Ayarlar → Gelişmiş → **Destek ve sorun bildir**; ayrıca OtonomEv Forum'daki
+- **Yardım:** panelde Ayarlar → Gelişmiş → **Destek ve geri bildirim**; ayrıca OtonomEv Forum'daki
   [OtonomPanel başlığında](https://otonomev.com/forum/otonompanel/) sorabilirsiniz. Kılavuz:
   [otonomev.com/otonompanel/kilavuz](https://otonomev.com/otonompanel/kilavuz/).
 
