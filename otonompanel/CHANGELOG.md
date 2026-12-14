@@ -1,5 +1,25 @@
 # Değişiklikler / Changelog
 
+## 1.0.8 (14 Aralık 2026)
+- Önemli düzeltme: aynı cihazın ikinci kartı (ör. gösterge ya da grafik görünümlü kopya) eklenince panel bir sonraki açılışta "Panel kurulamadı: … is an invalid entity ID" diyerek açılmıyordu. Düzeltildi; böyle kaydedilmiş paneller de açılır.
+- Ana ekrandaki oda kartlarında hızlı düğmeler: Işıklar, Medya, Perde ve Kapat. Ayarlar → Gelişmiş'ten kapatılabilir.
+- Güvenlik sayfası: üstte durum özeti (kilitler, kapı ve pencereler, duman/su, son hareket) ve alarmın altında son 24 saatin olayları (Home Assistant kayıt defterinden; kim yaptığı HA verirse yazılır).
+- Düzeltme: ana ekrandan eklenen gösterge, çubuk, grafik ve atık toplama kartı artık ana ekranın sağ sütununda görünür (önceden yalnız oda penceresine giriyordu). Salt okunur uyarısı modu kapatma yolunu söyler.
+- Saat ve tarih: Ayarlar → Gelişmiş'ten ya da düzenleme modunda saate dokunarak 24 / 12 saat, saniye ve tarih biçimi seçilir; ekran koruyucu da aynı biçimi kullanır.
+- Grafik kartına sensör eklerken sayısal değerli bütün sensörler aramayla seçilebilir; başka birimdeki sensör kendi ölçeğinde çizilir.
+- Tasarım düzeltmeleri: telefonda oda karosundaki hızlı düğmeler yalnız simgeyle (yazı kesilmez); Güvenlik sayfasında olaylar cihaz adını tekrar etmez, odayı yazar; su, kapı ve garaj sensörleri kendi simgesiyle; telefonda özet tek satırda kayar, sensör kartları iki sütun.
+- 3D ev (Pro, geliştirmede): İngilizce arayüz, ekran kararıp dönünce sahne kendini yeniden kurar, iki tablette aynı anda düzenlemede öbür hal Yedekler'e alınır.
+
+*English:*
+- Important fix: after adding a second card for the same device (e.g. a gauge or graph copy), the panel failed to open on the next start with "… is an invalid entity ID". Fixed; panels already saved this way open again.
+- Quick buttons on the home screen's room cards: Lights, Media, Blinds and Off. You can turn them off in Settings → Advanced.
+- Security page: a status summary at the top (locks, doors and windows, smoke/water, last motion) and the last 24 hours of events under the alarm (from the Home Assistant logbook; who did it is shown when HA provides it).
+- Fix: gauge, bar, graph and waste collection cards added from the home screen now appear in the home screen's right column (they used to go only into the room window). The read-only warning tells you how to turn the mode off.
+- Clock and date: choose 24- or 12-hour time, seconds and the date format in Settings → Advanced or by tapping the clock in edit mode; the screensaver uses the same format.
+- When adding sensors to a graph card, every sensor with a numeric value can be picked with search; a sensor with a different unit is drawn on its own scale.
+- Design fixes: on phones the room tile quick buttons show icons only (labels no longer cut off); on the Security page events no longer repeat the device name and show the room; water, door and garage sensors get their own icons; on phones the summary scrolls in one line and sensor cards use two columns.
+- 3D home (Pro, in development): English interface, the scene rebuilds itself after the display context is lost, and when two tablets edit at once the other version is kept in Backups.
+
 ## 1.0.7 (14 Aralık 2026)
 - Sayı gösteren sensörler gösterge, ilerleme çubuğu ya da grafik kartı olabilir; değere göre renk aralıkları (en çok 3) standart kartı da boyar. Ondalık basamak, birim ve 1 saatlik grafik de seçilebilir. Kart ayarları → Görünüm ya da Özel kartlar.
 - Grafik kartına aynı birimdeki 4 sensör daha eklenebilir; hepsi tek grafikte ayrı renkle.
