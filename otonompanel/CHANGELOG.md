@@ -1,5 +1,27 @@
 # Değişiklikler / Changelog
 
+## 1.0.7 (14 Aralık 2026)
+- Sayı gösteren sensörler gösterge, ilerleme çubuğu ya da grafik kartı olabilir; değere göre renk aralıkları (en çok 3) standart kartı da boyar. Ondalık basamak, birim ve 1 saatlik grafik de seçilebilir. Kart ayarları → Görünüm ya da Özel kartlar.
+- Grafik kartına aynı birimdeki 4 sensör daha eklenebilir; hepsi tek grafikte ayrı renkle.
+- Atık toplama kartı: takvimdeki sıradaki çöp ve geri dönüşüm günü, türüne göre renkli (Özel kartlar).
+- Pro: ekran koruyucuda güneşin yeri, gün doğumu ve gün batımı gösterilebilir.
+- Pro: sensör penceresindeki grafikte yakınlaştırma ve zamanda ileri geri kaydırma.
+- Pro bekleme listesindeysen kodun Ayarlar'da Sürüm satırının altında görünür ve kopyalanabilir.
+- Pro: Robot Süpürge bakım listesinde kaç parçanın görüneceğini seçebilirsin (düzenleme modunda); bakımı en yakın parça en üstte.
+- İngilizce panelde mutfak zamanlayıcısının hazır süre düğmelerinde 'dk' yerine 'min' yazar.
+- Pro: Ekran koruyucu kişiselleştirmede saatin yanındaki yazıların (tarih, hava, not, sayaçlar) boyutu seçilebilir.
+
+*English:*
+- Sensors with numeric values can be shown as a gauge, progress bar or graph card; colour ranges by value (up to 3) also tint the standard card. You can also choose decimal places, the unit and a 1-hour graph. Card settings → Appearance, or Special cards.
+- You can add up to 4 more sensors with the same unit to a graph card; all are drawn on one graph in separate colours.
+- Waste collection card: the next rubbish and recycling day from your calendar, coloured by type (Special cards).
+- Pro: the screensaver can show the sun's position, sunrise and sunset.
+- Pro: zoom into the graph in the sensor window and move back and forward in time.
+- If you're on the Pro waiting list, your code now appears under the Edition row in Settings and can be copied.
+- Pro: choose how many parts the Robot Vacuum maintenance list shows (in edit mode); the part due soonest is at the top.
+- In the English panel the kitchen timer's quick buttons now say 'min' instead of 'dk'.
+- Pro: in screensaver customization you can choose the size of the text next to the clock (date, weather, note, timers).
+
 ## 1.0.6 (14 Aralık 2026)
 - Düzenleme modunda ana ekrandaki odalar alanına eklenen bir cihaz × ile kaldırılamıyordu; düzeltildi.
 
