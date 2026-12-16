@@ -1,5 +1,13 @@
 # Değişiklikler / Changelog
 
+## 1.0.9 (16 Aralık 2026)
+- Destek penceresinde, "Bu sürümde yenilikler"de ve kullanım kılavuzunda OtonomEv Forum'daki OtonomPanel bölümüne bağlantı. Yalnız tıklayınca açılır; panelden hiçbir bilgi gitmez.
+- Kamera: karta dokununca açılan pencerede görüntü artık canlı akıştır (Home Assistant'ın kamera akışı); tam ekran düğmesi ya da görüntüye dokunma kamerayı bütün ekranda açar (Esc, Geri ya da dokunma kapatır). Akış açılamazsa eskisi gibi 10 saniyede bir yenilenen son kare gösterilir.
+
+*English:*
+- A link to the OtonomPanel section of the OtonomEv Forum in the Support window, in "What's new" and in the user guide. It opens only when you tap it; nothing is sent from the panel.
+- Camera: the window that opens when you tap a camera card now shows the live stream (Home Assistant's camera stream); the full-screen button or tapping the image opens the camera on the whole screen (Esc, Back or a tap closes it). If the stream can't be opened, the last image refreshed every 10 seconds is shown as before.
+
 ## 1.0.8 (14 Aralık 2026)
 - Önemli düzeltme: aynı cihazın ikinci kartı (ör. gösterge ya da grafik görünümlü kopya) eklenince panel bir sonraki açılışta "Panel kurulamadı: … is an invalid entity ID" diyerek açılmıyordu. Düzeltildi; böyle kaydedilmiş paneller de açılır.
 - Ana ekrandaki oda kartlarında hızlı düğmeler: Işıklar, Medya, Perde ve Kapat. Ayarlar → Gelişmiş'ten kapatılabilir.
