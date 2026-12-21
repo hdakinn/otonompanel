@@ -1,5 +1,15 @@
 # Değişiklikler / Changelog
 
+## 1.0.10 (21 Aralık 2026)
+- Destek: cevaplanmış talebe Ayarlar → Destek'ten ek mesaj yazılabilir (talep başına en çok 5); talep yeniden açılır. Cevaplar ve ek mesajlar zaman sırasıyla görünür. Ek mesaja tanı bilgisi eklenmez.
+- Destek: bağlantı koparken gönderilen talep aynı metinle yeniden gönderilince sunucuda ikinci talep açılmaz.
+- 3D ev (Pro, geliştirmede): görünüm düğmeleri tek menüde; özel günlerde ev kendiliğinden süslenir (yılbaşı, ulusal bayramlar, Sevgililer, Anneler, Babalar Günü, doğum günü); dış kapı her zaman görünür ve düzenleyicide seçilir; sıcaklık/nem haritası; kamera görüş alanları (açı ve mesafe ayarlanır); garaj, akıllı bahçe ve çevre düzenlemesi eşyaları.
+
+*English:*
+- Support: you can add a follow-up message to a request that has a reply (Settings → Support; at most 5 per request); the request opens again. Replies and follow-ups are shown in time order. No diagnostic information is added to a follow-up.
+- Support: a request sent while the connection drops is not created a second time on the server when you send the same text again.
+- 3D home (Pro, in development): view buttons in one menu; on special days the home decorates itself (New Year, national holidays, Valentine's, Mother's and Father's Day, birthdays); the front door always shows and can be chosen in the editor; temperature/humidity map; camera fields of view (angle and range adjustable); garage, smart garden and landscaping items.
+
 ## 1.0.9 (16 Aralık 2026)
 - Destek penceresinde, "Bu sürümde yenilikler"de ve kullanım kılavuzunda OtonomEv Forum'daki OtonomPanel bölümüne bağlantı. Yalnız tıklayınca açılır; panelden hiçbir bilgi gitmez.
 - Kamera: karta dokununca açılan pencerede görüntü artık canlı akıştır (Home Assistant'ın kamera akışı); tam ekran düğmesi ya da görüntüye dokunma kamerayı bütün ekranda açar (Esc, Geri ya da dokunma kapatır). Akış açılamazsa eskisi gibi 10 saniyede bir yenilenen son kare gösterilir.
