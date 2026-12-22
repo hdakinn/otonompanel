@@ -3,8 +3,8 @@ configuration:
   ha_adresi:
     name: Home Assistant internal address
     description: >-
-      The address the app uses to reach Home Assistant. Leave it unchanged in most homes (http://homeassistant:8123).
-      Change it only if Home Assistant runs on a different port.
+      The address the app uses to reach Home Assistant. Leave it unchanged in most homes (http://homeassistant:8123);
+      the app finds port 8123 or 80 by itself. Change it only if you set another port in Home Assistant.
   gunluk_seviyesi:
     name: Log level
     description: >-

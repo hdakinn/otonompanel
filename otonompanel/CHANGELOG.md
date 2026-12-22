@@ -1,5 +1,17 @@
 # Değişiklikler / Changelog
 
+## 1.0.12 (22 Aralık 2026)
+- Önemli düzeltme: Home Assistant'ı 2026.8 (Ağustos 2026) ya da daha yeni bir sürümle sıfırdan kurduysan panel giriş yapamıyordu ("Connection refused"). Yeni kurulan Home Assistant 8123 yerine 80 portunu kullanıyor; panel artık doğru portu kendisi buluyor. Eski kurulumlarda değişen bir şey yok.
+- Önemli düzeltme: elektrik kesintisinden ya da Home Assistant yeniden başladıktan sonra panel, Home Assistant daha açılırken yüklenirse kayıtlı kartları kaldırabiliyordu. Artık açılmasını bekler, kartlara dokunmaz.
+- Portu Home Assistant'ta sonradan değiştirirsen kurulu cihazlar yeni porta kendiliğinden geçer; yeniden kurulum gerekmez.
+- Home Assistant kapalıyken ya da yeni açılırken giriş denenirse panel bunu açıkça yazar.
+
+*English:*
+- Important fix: if you installed Home Assistant from scratch with version 2026.8 (August 2026) or later, the panel couldn't sign in ("Connection refused"). New installations use port 80 instead of 8123; the panel now finds the right port by itself. Nothing changes for older installations.
+- Important fix: after a power cut or a Home Assistant restart, a panel that loaded while Home Assistant was still starting could remove your saved cards. It now waits and leaves your cards alone.
+- If you change the port in Home Assistant later, devices that are already set up move to the new port on their own; there is no need to set them up again.
+- If you try to sign in while Home Assistant is off or still starting, the panel now says so.
+
 ## 1.0.11 (22 Aralık 2026)
 - Düzeltme: panelin iPadOS / iOS 16.4'ten eski iPad ve iPhone'larda (ör. iPadOS 15'te kalan iPad Air 2 ve iPad mini 4) açılmasını engelleyen hata giderildi. Hata 1.0.4 ile gelmişti.
 - Düzeltme: kameranın büyük görüntüsü kapatılınca canlı akış arkada açık kalmıyor. Birkaç kez açılıp kapatınca paneldeki resimler gelmeyebiliyordu.

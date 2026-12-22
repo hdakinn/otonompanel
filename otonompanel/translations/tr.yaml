@@ -4,8 +4,8 @@ configuration:
   ha_adresi:
     name: Home Assistant iç adresi
     description: >-
-      Uygulamanın Home Assistant'a ulaştığı adres. Çoğu evde değiştirmeyin (http://homeassistant:8123).
-      Home Assistant'ı farklı bir portta çalıştırıyorsanız düzeltin.
+      Uygulamanın Home Assistant'a ulaştığı adres. Çoğu evde değiştirmeyin (http://homeassistant:8123);
+      uygulama 8123 ya da 80 portunu kendisi bulur. Yalnızca Home Assistant'ta başka bir port ayarladıysanız düzeltin.
   gunluk_seviyesi:
     name: Günlük ayrıntısı
     description: >-

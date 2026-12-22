@@ -60,7 +60,8 @@ customization, and per-tablet views.
 
 ### Options
 - `ha_adresi` (Configuration tab): The internal address the app uses to reach Home Assistant. Default: `http://homeassistant:8123`.
-  Only change it if Home Assistant runs on a different port or address.
+  The app finds the port by itself: 8123, or 80 on systems installed from scratch since Home Assistant 2026.8.
+  Only change this option if you set another port or address in Home Assistant.
 - `gunluk_seviyesi`: `debug`, `info`, `warning`, or `error`. `debug` also writes the tablets' info lines to
   the app's **Log** tab (use it when troubleshooting).
 
@@ -163,7 +164,8 @@ otomasyonları, uzun basma ve çift dokunma, koşullu kart, ek temalar, canlı h
 
 ### Seçenekler
 - `ha_adresi` (Yapılandırma sekmesi): Uygulamanın Home Assistant'a ulaştığı iç adres. Varsayılan `http://homeassistant:8123`.
-  Yalnızca Home Assistant'ı farklı bir portta ya da adreste çalıştırıyorsanız değiştirin.
+  Uygulama portu kendisi bulur: 8123 ya da Home Assistant 2026.8'den beri sıfırdan kurulan sistemlerde 80.
+  Bu seçeneği yalnızca Home Assistant'ta başka bir port ya da adres ayarladıysanız değiştirin.
 - `gunluk_seviyesi`: `debug`, `info`, `warning` ya da `error`. `debug` tabletlerin bilgi satırlarını da
   uygulamanın **Günlük** sekmesine yazar (sorun ararken kullanın).
 
