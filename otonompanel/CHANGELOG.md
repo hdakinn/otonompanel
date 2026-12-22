@@ -1,5 +1,13 @@
 # Değişiklikler / Changelog
 
+## 1.0.11 (22 Aralık 2026)
+- Düzeltme: panelin iPadOS / iOS 16.4'ten eski iPad ve iPhone'larda (ör. iPadOS 15'te kalan iPad Air 2 ve iPad mini 4) açılmasını engelleyen hata giderildi. Hata 1.0.4 ile gelmişti.
+- Düzeltme: kameranın büyük görüntüsü kapatılınca canlı akış arkada açık kalmıyor. Birkaç kez açılıp kapatınca paneldeki resimler gelmeyebiliyordu.
+
+*English:*
+- Fix: the error that stopped the panel from opening on iPads and iPhones older than iPadOS / iOS 16.4 (for example iPad Air 2 and iPad mini 4, which stay on iPadOS 15) is fixed. It came with 1.0.4.
+- Fix: closing a camera's large view no longer leaves the live stream running in the background. After opening and closing it a few times, pictures in the panel could stop loading.
+
 ## 1.0.10 (21 Aralık 2026)
 - Destek: cevaplanmış talebe Ayarlar → Destek'ten ek mesaj yazılabilir (talep başına en çok 5); talep yeniden açılır. Cevaplar ve ek mesajlar zaman sırasıyla görünür. Ek mesaja tanı bilgisi eklenmez.
 - Destek: bağlantı koparken gönderilen talep aynı metinle yeniden gönderilince sunucuda ikinci talep açılmaz.
