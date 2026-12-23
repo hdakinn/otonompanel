@@ -4,11 +4,11 @@ configuration:
   ha_adresi:
     name: Home Assistant iç adresi
     description: >-
-      Uygulamanın Home Assistant'a ulaştığı adres. Çoğu evde değiştirmeyin (http://homeassistant:8123);
-      uygulama 8123 ya da 80 portunu kendisi bulur. Yalnızca Home Assistant'ta başka bir port ayarladıysanız düzeltin.
+      Uygulamanın Home Assistant'a ulaştığı adres. Çoğu evde değiştirme (http://homeassistant:8123);
+      uygulama 8123 ya da 80 portunu kendisi bulur. Yalnızca Home Assistant'ta başka bir port ayarladıysan düzelt.
   gunluk_seviyesi:
     name: Günlük ayrıntısı
     description: >-
-      Günlük sekmesine ne kadar ayrıntı yazılacağı. Sorun ararken "debug" seçin; tabletlerin bilgi satırları da yazılır.
+      Günlük sekmesine ne kadar ayrıntı yazılacağı. Sorun ararken "debug" seç; tabletlerin bilgi satırları da yazılır.
 network:
-  8098/tcp: Tablet paneli. Tablette http://HA-ADRESİ:8098 açılır. İnternete açmayın (port yönlendirme yapmayın).
+  8098/tcp: Tablet paneli. Tablette http://HA-ADRESİ:8098 açılır. İnternete açma (port yönlendirme yapma).

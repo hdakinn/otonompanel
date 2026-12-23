@@ -122,7 +122,7 @@ input:focus-visible, .dugme:focus-visible, a:focus-visible { outline: 2px solid 
           <label class="secenek"><input type="radio" name="tur" value="os" checked>
             <span><strong>Home Assistant OS</strong><small>Ayarlar menüsünde "Uygulamalar" var. Çoğu ev böyle (Raspberry Pi, Green, Yellow, sanal makine).</small></span></label>
           <label class="secenek"><input type="radio" name="tur" value="core">
-            <span><strong>Container ya da Core</strong><small>"Uygulamalar" menüsü yok. Panel Home Assistant'ın www klasörüne kopyalanır.</small></span></label>
+            <span><strong>Container ya da Core</strong><small>Ayarlar menüsünde "Uygulamalar" yok.</small></span></label>
         </fieldset>
       </div>
     </section>
@@ -161,32 +161,28 @@ input:focus-visible, .dugme:focus-visible, a:focus-visible { outline: 2px solid 
           <li><b>Home Assistant ile giriş yap</b>'a bas, <b>yönetici</b> kullanıcınla gir.</li>
           <li>Kurulum evini tarar ve paneli hazırlar; istediğin cihazları seç, kaydet.</li>
         </ol>
-        <p class="not">Kenar çubuğundaki <b>OtonomPanel (Beta)</b>'dan da açılır.</p>
+        <p class="not">Kenar çubuğundaki <b>OtonomPanel</b>'den de açılır.</p>
       </div>
     </section>
 
     <section class="adim" data-yol="core" aria-labelledby="b2c" hidden>
       <span class="adim__no" aria-hidden="true">2</span>
       <div class="adim__icerik">
-        <h2 id="b2c">Paneli Home Assistant'a kopyala</h2>
-        <ol>
-          <li>OtonomPanel paketindeki <b>panel</b> klasörünün içindekileri Home Assistant'ın yapılandırma klasöründe
-            <code>www/otonompanel/</code> altına kopyala.</li>
-          <li><code>www</code> klasörünü yeni açtıysan Home Assistant'ı bir kez yeniden başlat.</li>
-          <li>Paneli aç, <b>yönetici</b> kullanıcınla gir; kurulum evini tarar.</li>
-        </ol>
-        <a class="dugme birincil" data-www-bag target="_blank" rel="noopener noreferrer">Paneli aç</a>
+        <h2 id="b2c">Bu kurulumda desteklenmiyor</h2>
+        <p>OtonomPanel bir Home Assistant uygulaması olarak kurulur; Container ve Core kurulumlarında uygulama mağazası yoktur.
+          Panel için Home Assistant OS gerekir (Raspberry Pi, Green, Yellow ya da sanal makine).</p>
       </div>
     </section>
 
-    <section class="adim" aria-labelledby="b4">
-      <span class="adim__no" aria-hidden="true" data-tablet-no>4</span>
+    <section class="adim" data-yol="os" aria-labelledby="b4">
+      <span class="adim__no" aria-hidden="true">4</span>
       <div class="adim__icerik">
         <h2 id="b4">Tableti bağla</h2>
         <ol>
-          <li>Home Assistant'ta tablet için ayrı bir kullanıcı aç. <b>Yönetici yapma.</b>
-            <a data-kullanici-bag target="_blank" rel="noopener noreferrer">Kullanıcılar sayfası</a></li>
-          <li>Tablette bu adresi aç ya da kamerayla kodu okut, tablet kullanıcısıyla bir kez giriş yap.</li>
+          <li>Panelin kurulumu bitince ekranda bir QR kod çıkar (sonra da panelde Ayarlar → Erişim ve kilit → Cihazlar'da durur). Tabletin
+            kamerasıyla okut, sonra kodu gösteren ekranda <b>Bağla</b>'ya dokun. Panel tablette şifre sormadan açılır.</li>
+          <li>Tabletin kamerası yoksa aşağıdaki adresi tablette aç, <b>Başla</b>'ya, sonra <b>Şifre yazmadan bağla</b>'ya dokun; çıkan sayıyı
+            panelde QR kodun altına yaz. Tablet için açılan kullanıcı Home Assistant'ta: <a data-kullanici-bag target="_blank" rel="noopener noreferrer">Kullanıcılar sayfası</a></li>
         </ol>
         <div class="tablet">
           <div class="qr" data-qr role="img" aria-label="Tablet adresinin QR kodu"></div>
@@ -210,12 +206,12 @@ input:focus-visible, .dugme:focus-visible, a:focus-visible { outline: 2px solid 
       </div>
     </section>
 
-    <section class="adim" aria-labelledby="b5">
-      <span class="adim__no" aria-hidden="true" data-pro-no>5</span>
+    <section class="adim" data-yol="os" aria-labelledby="b5">
+      <span class="adim__no" aria-hidden="true">5</span>
       <div class="adim__icerik">
         <h2 id="b5">Pro (isteğe bağlı)</h2>
-        <p>Panel Lite olarak ücretsiz çalışır. Pro'yu <b>14 gün ücretsiz</b> denemek ya da lisans anahtarını girmek için
-          panelde <b>Ayarlar → Sürüm</b>'e dokun. Lisans evin tamamı içindir; bütün tabletlerde geçer.</p>
+        <p>Panel Lite olarak ücretsiz ve süresiz çalışır. Pro henüz satışta değil; neler getireceğini panelde
+          <b>Ayarlar → Sürüm</b>'den görebilirsin.</p>
       </div>
     </section>
 
@@ -224,7 +220,7 @@ input:focus-visible, .dugme:focus-visible, a:focus-visible { outline: 2px solid 
   </main>
   <script>(() => {
 'use strict';
-const KURULUM = Object.freeze({"surum": "1.0.12", "appId": "0d208a70_otonompanel", "repositoryUrl": "https://github.com/hdakinn/otonompanel", "yayin": true});
+const KURULUM = Object.freeze({"surum": "1.0.13", "appId": "0d208a70_otonompanel", "repositoryUrl": "https://github.com/hdakinn/otonompanel", "yayin": true});
 /**
  * qr.js - QR kodu üretici (bayt kipi, hata düzeltme düzeyi M, sürüm 1-10)
  * ========================================================================
@@ -643,11 +639,6 @@ function tabletUrl(hostname, port = APP_TABLET_PORT) {
   return `http://${hostname}:${port}`;
 }
 
-/** HA OS olmayan kurulum (Container / Core): /config/www yolu. */
-function wwwPanelUrl(haUrl) {
-  return `${haUrl}/local/otonompanel/index.html`;
-}
-
 /**
  * HA'da App sayfasını açan bağlantı. Depo adresi verilirse HA, depo ekli değilse eklemeyi sorar.
  * @param {string} haUrl normalizeHaUrl çıktısı
@@ -687,11 +678,11 @@ const $$ = sel => [...document.querySelectorAll(sel)];
 
 const state = { ha: null, tabletHost: '', probeSeq: 0, moved: {} }; // moved: yazılan adres → cevap veren adres (öbür varsayılan kapı)
 
-// ---- Dil (YÖN-681, 10 Aralık 2026) ----------------------------------------------------------------------------
+// ---- Dil ---------------------------------------------------------------------------------------------------
 // Sayfa Türkçe yazılıdır; bilgisayarın dili Türkçe değilse metinler aşağıdaki İngilizce karşılıklarıyla değişir.
 // T: sayfadaki öğelerin içeriği (boşluklar sadeleştirilerek eşleşir), M: betik iletileri (Türkçe metin kimliktir).
 const DIL = String(navigator.language || '').toLowerCase().startsWith('tr') ? 'tr' : 'en';
-const CEVIRI = {"T": {"OtonomPanel kurulumu": "OtonomPanel setup", "Home Assistant adresin": "Your Home Assistant address", "OtonomPanel uygulamasını kur": "Install the OtonomPanel app", "Paneli kur": "Set up the panel", "Paneli Home Assistant'a kopyala": "Copy the panel to Home Assistant", "Tableti bağla": "Connect the tablet", "Pro (isteğe bağlı)": "Pro (optional)", "Bu sayfa yalnız bilgisayarında çalışır. Hiçbir bilgiyi internete göndermez. <span class=\"surum\" data-surum></span>": "This page runs only on your computer. It sends nothing to the internet. <span class=\"surum\" data-surum></span>", "Yayın öncesi sürüm: OtonomPanel henüz uygulama mağazasında yok. Kurulum yerel klasörden yapılır (2. adım).": "Pre-release version: OtonomPanel isn't in the app store yet. It's installed from a local folder (step 2).", "Tarayıcıda Home Assistant'ı hangi adresle açıyorsan onu yaz. Home Assistant 2025.12 ya da üstü gerekir.": "Enter the address you use to open Home Assistant in your browser. Home Assistant 2025.12 or later is required.", "<b>Kurulum</b>'a, sonra <b>Başlat</b>'a bas. <b>Kenar çubuğunda göster</b> açık kalsın.": "Click <b>Install</b>, then <b>Start</b>. Leave <b>Show in sidebar</b> turned on.", "Kenar çubuğundaki <b>OtonomPanel (Beta)</b>'dan da açılır.": "You can also open it from <b>OtonomPanel</b> in the sidebar.", "Android tabletler \".local\" adını çoğu zaman bulamaz. Home Assistant'ın IP adresini yaz (Home Assistant'ta Ayarlar → Sistem → Ağ):": "Android tablets often can't resolve \".local\" names. Enter Home Assistant's IP address (in Home Assistant: Settings → System → Network):", "Bu adres ev dışından erişim adresine benziyor. Panel ev ağından açılır (8098 portu internete açılmaz): Home Assistant'ın evdeki IP adresini yaz.": "This looks like a remote-access address. The panel opens on your home network (port 8098 isn't exposed to the internet): enter Home Assistant's local IP address.", "Panel Lite olarak ücretsiz çalışır. Pro'yu <b>14 gün ücretsiz</b> denemek ya da lisans anahtarını girmek için panelde <b>Ayarlar → Sürüm</b>'e dokun. Lisans evin tamamı içindir; bütün tabletlerde geçer.": "The panel runs free as Lite. To try Pro <b>free for 14 days</b> or enter a license key, tap <b>Settings → Edition</b> in the panel. A license covers the whole home and works on every tablet.", "Açılan sayfada \"Uygulama deposu eklensin mi?\" sorusuna <b>Ekle</b> de.": "On the page that opens, answer <b>Add</b> when asked to add the app repository.", "Home Assistant'ta <b>Samba share</b> uygulamasını kur ve başlat (dosya paylaşımı).": "In Home Assistant, install and start the <b>Samba share</b> app (file sharing).", "Windows Dosya Gezgini'nin adres çubuğuna <code data-samba></code> yaz.": "Type <code data-samba></code> into the address bar of Windows File Explorer.", "OtonomPanel paketindeki <b>otonompanel</b> klasörünü bu klasöre kopyala.": "Copy the <b>otonompanel</b> folder from the OtonomPanel package into this folder.", "Ayarlar → Uygulamalar → <b>Uygulama mağazası</b>'nda sağ üstteki menüden <b>Güncellemeleri kontrol et</b>'e bas: OtonomPanel <b>Local apps</b> bölümünde görünür.": "In Settings → Apps → <b>App store</b>, choose <b>Check for updates</b> from the menu at the top right: OtonomPanel appears under <b>Local apps</b>.", "<b>Home Assistant ile giriş yap</b>'a bas, <b>yönetici</b> kullanıcınla gir.": "Click <b>Sign in with Home Assistant</b> and sign in with your <b>administrator</b> user.", "Kurulum evini tarar ve paneli hazırlar; istediğin cihazları seç, kaydet.": "Setup scans your home and prepares the panel; choose the devices you want and save.", "OtonomPanel paketindeki <b>panel</b> klasörünün içindekileri Home Assistant'ın yapılandırma klasöründe <code>www/otonompanel/</code> altına kopyala.": "Copy the contents of the <b>panel</b> folder from the OtonomPanel package into <code>www/otonompanel/</code> in Home Assistant's configuration folder.", "<code>www</code> klasörünü yeni açtıysan Home Assistant'ı bir kez yeniden başlat.": "If you just created the <code>www</code> folder, restart Home Assistant once.", "Paneli aç, <b>yönetici</b> kullanıcınla gir; kurulum evini tarar.": "Open the panel and sign in with your <b>administrator</b> user; setup scans your home.", "Home Assistant'ta tablet için ayrı bir kullanıcı aç. <b>Yönetici yapma.</b> <a data-kullanici-bag target=\"_blank\" rel=\"noopener noreferrer\">Kullanıcılar sayfası</a>": "In Home Assistant, create a separate user for the tablet. <b>Don't make it an administrator.</b> <a data-kullanici-bag target=\"_blank\" rel=\"noopener noreferrer\">Users page</a>", "Tablette bu adresi aç ya da kamerayla kodu okut, tablet kullanıcısıyla bir kez giriş yap.": "On the tablet, open this address or scan the code with the camera, then sign in once with the tablet user.", "Sayfayı ana ekrana ekle: Android'de Chrome menüsü → <b>Ana ekrana ekle</b>; iPad'de Safari'de Paylaş → <b>Ana Ekrana Ekle</b>. Panel oradan tam ekran açılır.": "Add the page to the home screen: on Android, Chrome menu → <b>Add to Home screen</b>; on iPad, Safari Share → <b>Add to Home Screen</b>. The panel then opens full screen from there.", "Tabletin ayarlarında ekranın kapanma süresini uzat (ya da şarjdayken açık kalsın).": "In the tablet's settings, lengthen the screen timeout (or keep it on while charging).", "Home Assistant kurulum türü": "Home Assistant installation type", "Ayarlar menüsünde \"Uygulamalar\" var. Çoğu ev böyle (Raspberry Pi, Green, Yellow, sanal makine).": "The Settings menu has \"Apps\". Most homes are like this (Raspberry Pi, Green, Yellow, virtual machine).", "\"Uygulamalar\" menüsü yok. Panel Home Assistant'ın www klasörüne kopyalanır.": "There's no \"Apps\" menu. The panel is copied into Home Assistant's www folder.", "OtonomPanel'i Home Assistant'a ekle": "Add OtonomPanel to Home Assistant", "OtonomPanel uygulamasını aç": "Open the OtonomPanel app", "Paneli aç": "Open the panel", "Kullanıcılar sayfası": "Users page", "Bağlantıyı dene": "Test connection", "Kopyala": "Copy", "Sorun mu var? Home Assistant'ta OtonomPanel uygulamasının <b>Günlük</b> sekmesi tabletlerin hatalarını da gösterir.": "Having trouble? In Home Assistant, the OtonomPanel app's <b>Log</b> tab also shows the tablets' errors.", "OtonomPanel kurulum yardımcısı": "OtonomPanel setup helper", "Container ya da Core": "Container or Core", "ör. 192.168.1.20": "e.g. 192.168.1.20", "Tablet için IP adresi (isteğe bağlı)": "IP address for the tablet (optional)"}, "M": {"Adres QR için çok uzun.": "The address is too long for a QR code.", "Ulaşıldı: {url} yanıt veriyor.": "Reached: {url} is responding.", " Bilgisayar \".local\" adını bulamıyor olabilir; Home Assistant'ın IP adresini dene.": " Your computer may not resolve \".local\" names; try Home Assistant's IP address.", " Adresi, portu ve bilgisayarın aynı ağda olduğunu kontrol et.": " Check the address, the port, and that your computer is on the same network.", "Ulaşılamadı.": "Couldn't reach it.", "Kopyalandı": "Copied", "Seçildi: Ctrl+C": "Selected: Ctrl+C", "Sürüm {v}": "Version {v}", "Home Assistant adresini yaz.": "Enter the Home Assistant address.", "Adreste boşluk olamaz.": "The address can't contain spaces.", "Adreste makine adı ya da IP yok.": "The address has no host name or IP.", "Adrese kullanıcı adı ya da şifre yazma.": "Don't put a username or password in the address.", "Tablet adresi için yalnız IP ya da makine adı yaz (ör. 192.168.1.20).": "For the tablet address, enter only an IP or host name (e.g. 192.168.1.20).", "Adres anlaşılamadı. Örnek: http://192.168.1.20:8123": "Couldn't understand the address. Example: http://192.168.1.20:8123", "Adres http:// ya da https:// ile başlamalı.": "The address must start with http:// or https://.", "Deneniyor…": "Testing…", "Kopyala": "Copy"}}; // dil-ok
+const CEVIRI = {"T": {"OtonomPanel kurulumu": "OtonomPanel setup", "Home Assistant adresin": "Your Home Assistant address", "OtonomPanel uygulamasını kur": "Install the OtonomPanel app", "Paneli kur": "Set up the panel", "Tableti bağla": "Connect the tablet", "Pro (isteğe bağlı)": "Pro (optional)", "Bu sayfa yalnız bilgisayarında çalışır. Hiçbir bilgiyi internete göndermez. <span class=\"surum\" data-surum></span>": "This page runs only on your computer. It sends nothing to the internet. <span class=\"surum\" data-surum></span>", "Yayın öncesi sürüm: OtonomPanel henüz uygulama mağazasında yok. Kurulum yerel klasörden yapılır (2. adım).": "Pre-release version: OtonomPanel isn't in the app store yet. It's installed from a local folder (step 2).", "Tarayıcıda Home Assistant'ı hangi adresle açıyorsan onu yaz. Home Assistant 2025.12 ya da üstü gerekir.": "Enter the address you use to open Home Assistant in your browser. Home Assistant 2025.12 or later is required.", "<b>Kurulum</b>'a, sonra <b>Başlat</b>'a bas. <b>Kenar çubuğunda göster</b> açık kalsın.": "Click <b>Install</b>, then <b>Start</b>. Leave <b>Show in sidebar</b> turned on.", "Android tabletler \".local\" adını çoğu zaman bulamaz. Home Assistant'ın IP adresini yaz (Home Assistant'ta Ayarlar → Sistem → Ağ):": "Android tablets often can't resolve \".local\" names. Enter Home Assistant's IP address (in Home Assistant: Settings → System → Network):", "Bu adres ev dışından erişim adresine benziyor. Panel ev ağından açılır (8098 portu internete açılmaz): Home Assistant'ın evdeki IP adresini yaz.": "This looks like a remote-access address. The panel opens on your home network (port 8098 isn't exposed to the internet): enter Home Assistant's local IP address.", "Açılan sayfada \"Uygulama deposu eklensin mi?\" sorusuna <b>Ekle</b> de.": "On the page that opens, answer <b>Add</b> when asked to add the app repository.", "Home Assistant'ta <b>Samba share</b> uygulamasını kur ve başlat (dosya paylaşımı).": "In Home Assistant, install and start the <b>Samba share</b> app (file sharing).", "Windows Dosya Gezgini'nin adres çubuğuna <code data-samba></code> yaz.": "Type <code data-samba></code> into the address bar of Windows File Explorer.", "OtonomPanel paketindeki <b>otonompanel</b> klasörünü bu klasöre kopyala.": "Copy the <b>otonompanel</b> folder from the OtonomPanel package into this folder.", "Ayarlar → Uygulamalar → <b>Uygulama mağazası</b>'nda sağ üstteki menüden <b>Güncellemeleri kontrol et</b>'e bas: OtonomPanel <b>Local apps</b> bölümünde görünür.": "In Settings → Apps → <b>App store</b>, choose <b>Check for updates</b> from the menu at the top right: OtonomPanel appears under <b>Local apps</b>.", "<b>Home Assistant ile giriş yap</b>'a bas, <b>yönetici</b> kullanıcınla gir.": "Click <b>Sign in with Home Assistant</b> and sign in with your <b>administrator</b> user.", "Kurulum evini tarar ve paneli hazırlar; istediğin cihazları seç, kaydet.": "Setup scans your home and prepares the panel; choose the devices you want and save.", "Panelin kurulumu bitince ekranda bir QR kod çıkar (sonra da panelde Ayarlar → Erişim ve kilit → Cihazlar'da durur). Tabletin kamerasıyla okut, sonra kodu gösteren ekranda <b>Bağla</b>'ya dokun. Panel tablette şifre sormadan açılır.": "When the panel setup is done, a QR code appears (it also stays in the panel under Settings → Access and lock → Devices). Scan it with the tablet's camera, then tap <b>Connect</b> on the screen that shows the code. The panel opens on the tablet without asking for a password.", "Tabletin kamerası yoksa aşağıdaki adresi tablette aç, <b>Başla</b>'ya, sonra <b>Şifre yazmadan bağla</b>'ya dokun; çıkan sayıyı panelde QR kodun altına yaz. Tablet için açılan kullanıcı Home Assistant'ta: <a data-kullanici-bag target=\"_blank\" rel=\"noopener noreferrer\">Kullanıcılar sayfası</a>": "If the tablet has no camera, open the address below on the tablet, tap <b>Start</b>, then <b>Connect without a password</b>, and enter the number it shows below the QR code in the panel. The user created for the tablet is in Home Assistant: <a data-kullanici-bag target=\"_blank\" rel=\"noopener noreferrer\">Users page</a>", "Sayfayı ana ekrana ekle: Android'de Chrome menüsü → <b>Ana ekrana ekle</b>; iPad'de Safari'de Paylaş → <b>Ana Ekrana Ekle</b>. Panel oradan tam ekran açılır.": "Add the page to the home screen: on Android, Chrome menu → <b>Add to Home screen</b>; on iPad, Safari Share → <b>Add to Home Screen</b>. The panel then opens full screen from there.", "Tabletin ayarlarında ekranın kapanma süresini uzat (ya da şarjdayken açık kalsın).": "In the tablet's settings, lengthen the screen timeout (or keep it on while charging).", "Home Assistant kurulum türü": "Home Assistant installation type", "Ayarlar menüsünde \"Uygulamalar\" var. Çoğu ev böyle (Raspberry Pi, Green, Yellow, sanal makine).": "The Settings menu has \"Apps\". Most homes are like this (Raspberry Pi, Green, Yellow, virtual machine).", "OtonomPanel'i Home Assistant'a ekle": "Add OtonomPanel to Home Assistant", "OtonomPanel uygulamasını aç": "Open the OtonomPanel app", "Paneli aç": "Open the panel", "Kullanıcılar sayfası": "Users page", "Bağlantıyı dene": "Test connection", "Kopyala": "Copy", "Sorun mu var? Home Assistant'ta OtonomPanel uygulamasının <b>Günlük</b> sekmesi tabletlerin hatalarını da gösterir.": "Having trouble? In Home Assistant, the OtonomPanel app's <b>Log</b> tab also shows the tablets' errors.", "OtonomPanel kurulum yardımcısı": "OtonomPanel setup helper", "Container ya da Core": "Container or Core", "ör. 192.168.1.20": "e.g. 192.168.1.20", "Tablet için IP adresi (isteğe bağlı)": "IP address for the tablet (optional)", "Kenar çubuğundaki <b>OtonomPanel</b>'den de açılır.": "You can also open it from <b>OtonomPanel</b> in the sidebar.", "Bu kurulumda desteklenmiyor": "Not supported on this installation", "OtonomPanel bir Home Assistant uygulaması olarak kurulur; Container ve Core kurulumlarında uygulama mağazası yoktur. Panel için Home Assistant OS gerekir (Raspberry Pi, Green, Yellow ya da sanal makine).": "OtonomPanel is installed as a Home Assistant app; Container and Core installations have no app store. The panel requires Home Assistant OS (Raspberry Pi, Green, Yellow or a virtual machine).", "Ayarlar menüsünde \"Uygulamalar\" yok.": "The Settings menu has no \"Apps\".", "Panel Lite olarak ücretsiz ve süresiz çalışır. Pro henüz satışta değil; neler getireceğini panelde <b>Ayarlar → Sürüm</b>'den görebilirsin.": "The panel runs free as Lite, with no time limit. Pro isn't on sale yet; see what it will bring under <b>Settings → Edition</b> in the panel."}, "M": {"Adres QR için çok uzun.": "The address is too long for a QR code.", "Ulaşıldı: {url} yanıt veriyor.": "Reached: {url} is responding.", " Bilgisayar \".local\" adını bulamıyor olabilir; Home Assistant'ın IP adresini dene.": " Your computer may not resolve \".local\" names; try Home Assistant's IP address.", " Adresi, portu ve bilgisayarın aynı ağda olduğunu kontrol et.": " Check the address, the port, and that your computer is on the same network.", "Ulaşılamadı.": "Couldn't reach it.", "Kopyalandı": "Copied", "Seçildi: Ctrl+C": "Selected: Ctrl+C", "Sürüm {v}": "Version {v}", "Home Assistant adresini yaz.": "Enter the Home Assistant address.", "Adreste boşluk olamaz.": "The address can't contain spaces.", "Adreste makine adı ya da IP yok.": "The address has no host name or IP.", "Adrese kullanıcı adı ya da şifre yazma.": "Don't put a username or password in the address.", "Tablet adresi için yalnız IP ya da makine adı yaz (ör. 192.168.1.20).": "For the tablet address, enter only an IP or host name (e.g. 192.168.1.20).", "Adres anlaşılamadı. Örnek: http://192.168.1.20:8123": "Couldn't understand the address. Example: http://192.168.1.20:8123", "Adres http:// ya da https:// ile başlamalı.": "The address must start with http:// or https://.", "Deneniyor…": "Testing…", "Kopyala": "Copy"}}; // dil-ok
 const sade = html => String(html).replace(/=""/g, '').replace(/\s+/g, ' ').trim();
 /** Betik iletisi: Türkçe metin ya da İngilizce karşılığı; {ad} yer tutucuları doldurulur. */
 function msg(tr, vars) {
@@ -745,7 +736,7 @@ function refresh() {
   if (!result.ok) {
     state.ha = null;
     setStatus(status, msg(result.reason), 'kotu');
-    for (const sel of ['[data-app-bag]', '[data-panel-bag]', '[data-www-bag]', '[data-kullanici-bag]']) setLink(sel, '');
+    for (const sel of ['[data-app-bag]', '[data-panel-bag]', '[data-kullanici-bag]']) setLink(sel, '');
     $('[data-tablet-adres]').textContent = '—';
     $('[data-qr]').innerHTML = '';
     return;
@@ -754,9 +745,7 @@ function refresh() {
   if (state.ha?.url !== result.url) setStatus(status, '');
   state.ha = result;
   $('[data-samba]').textContent = `\\\\${result.hostname}\\local_apps`;
-  const coreMode = document.querySelector('input[name="tur"]:checked')?.value === 'core';
   setLink('[data-app-bag]', appPageLink(result.url, { appId: KURULUM.appId, repositoryUrl: KURULUM.repositoryUrl }));
-  setLink('[data-www-bag]', wwwPanelUrl(result.url));
   setLink('[data-kullanici-bag]', usersPageLink(result.url));
 
   const ipInput = $('#tablet-ip');
@@ -766,18 +755,10 @@ function refresh() {
   const givenIp = host.ok && hostname !== result.hostname;
   $('[data-mdns]').hidden = !isMdnsHostname(hostname);
   // Ev dışı erişim adresi (https / alan adı): App'in tablet portu yalnız ev ağında açık, IP gerekir
-  $('[data-uzak]').hidden = coreMode || !isLikelyRemoteHost(hostname, result.https && !givenIp);
+  $('[data-uzak]').hidden = !isLikelyRemoteHost(hostname, result.https && !givenIp);
   setLink('[data-panel-bag]', tabletUrl(hostname));
 
-  // Tablet adresi: App yolunda App'in tablet portu, www yolunda HA'nın /local adresi
-  let address;
-  if (coreMode) {
-    const haHost = new URL(result.url);
-    haHost.hostname = hostname;
-    address = wwwPanelUrl(haHost.origin);
-  } else {
-    address = tabletUrl(hostname);
-  }
+  const address = tabletUrl(hostname); // App'in tablet portu
   $('[data-tablet-adres]').textContent = address;
   try {
     const qr = encodeQr(address);
@@ -834,8 +815,6 @@ function applyMode() {
   const core = document.querySelector('input[name="tur"]:checked')?.value === 'core';
   for (const el of $$('[data-yol="os"]')) el.hidden = core;
   for (const el of $$('[data-yol="core"]')) el.hidden = !core;
-  $('[data-tablet-no]').textContent = core ? '3' : '4';
-  $('[data-pro-no]').textContent = core ? '4' : '5';
   refresh();
 }
 

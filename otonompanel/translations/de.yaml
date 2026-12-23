@@ -1,0 +1,15 @@
+# Deutsche Namen der App-Optionen in Home Assistant (Supervisor: translations/<Sprache>.yaml)
+configuration:
+  ha_adresi:
+    name: Interne Adresse von Home Assistant
+    description: >-
+      Die Adresse, unter der die App Home Assistant erreicht. In den meisten Haushalten nicht ändern
+      (http://homeassistant:8123); die App findet Port 8123 oder 80 selbst. Passe sie nur an, wenn du in Home Assistant
+      einen anderen Port eingestellt hast.
+  gunluk_seviyesi:
+    name: Protokollstufe
+    description: >-
+      Wie ausführlich das Protokoll der App ist. Wähle bei der Fehlersuche „debug“; auch Info-Zeilen der Tablets werden
+      dann protokolliert.
+network:
+  8098/tcp: Tablet-Panel. Öffne auf dem Tablet http://HA-ADRESSE:8098. Nicht ins Internet freigeben (keine Portweiterleitung).

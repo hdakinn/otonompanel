@@ -6,14 +6,15 @@ This repository contains the **OtonomPanel** app: it scans your Home Assistant h
 home dashboard for your tablet. Lite is free with no time limit; Pro is coming soon.
 
 ## Installation
-**[Add to Home Assistant](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fhdakinn%2Fotonompanel)**
+**[Add to Home Assistant](https://my.home-assistant.io/redirect/supervisor_addon/?addon=0d208a70_otonompanel&repository_url=https%3A%2F%2Fgithub.com%2Fhdakinn%2Fotonompanel)**
 
-1. Tap the link above, then tap **Add**. To add it manually: in Home Assistant go to **Settings → Apps →
-   App store** → the menu at the top right → **Repositories**, and add this repository's address: `https://github.com/hdakinn/otonompanel`
-2. Open the **OtonomPanel** app in the store, tap **Install**, then **Start**.
+1. Tap the link above, then tap **Add**; the app's page opens. To add it manually: in Home Assistant go to **Settings → Apps →
+   App store** → the menu at the top right → **Repositories**, and add this repository's address: `https://github.com/hdakinn/otonompanel`; then open **OtonomPanel** in the list.
+2. Tap **Install**, then **Start**.
 3. Open **OtonomPanel** in the sidebar; the setup wizard greets you.
 
-For tablet connection and a QR code: download **OtonomPanel-Kurulum.html** (in this repository) to your computer and open it.
+To open the dashboard on a tablet, scan the QR code in the last step of the wizard. If you prefer a step-by-step page on your
+computer, download **OtonomPanel-Kurulum.html** from this repository and open it.
 Home Assistant Container and Core installations are not supported (the app store is required).
 
 Requirements: Home Assistant 2025.12 or later, Home Assistant OS (an installation with the app store). Home Assistant no longer supports the Supervised installation.
@@ -36,14 +37,15 @@ Bu depo **OtonomPanel** uygulamasını içerir: Home Assistant evinizi tarayıp 
 Lite ücretsiz ve süresizdir; Pro yakında.
 
 ### Kurulum
-**[Home Assistant'a ekle](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fhdakinn%2Fotonompanel)**
+**[Home Assistant'a ekle](https://my.home-assistant.io/redirect/supervisor_addon/?addon=0d208a70_otonompanel&repository_url=https%3A%2F%2Fgithub.com%2Fhdakinn%2Fotonompanel)**
 
-1. Yukarıdaki bağlantıya basın ve **Ekle**'ye dokunun. Elle eklemek için: Home Assistant'ta **Ayarlar → Uygulamalar →
-   Uygulama mağazası** → sağ üstteki menü → **Depolar**, bu deponun adresini ekleyin: `https://github.com/hdakinn/otonompanel`
-2. Mağazada **OtonomPanel** uygulamasını açın, **Kurulum**'a sonra **Başlat**'a basın.
+1. Yukarıdaki bağlantıya basın ve **Ekle**'ye dokunun; uygulamanın sayfası açılır. Elle eklemek için: Home Assistant'ta **Ayarlar → Uygulamalar →
+   Uygulama mağazası** → sağ üstteki menü → **Depolar**, bu deponun adresini ekleyin: `https://github.com/hdakinn/otonompanel`; sonra listeden **OtonomPanel**'i açın.
+2. **Kurulum**'a, sonra **Başlat**'a basın.
 3. Kenar çubuğundaki **OtonomPanel**'i açın; kurulum sihirbazı karşılar.
 
-Tablet bağlantısı ve QR kodu için: **OtonomPanel-Kurulum.html** dosyasını (bu depoda) bilgisayarınıza indirip açın.
+Paneli tablette açmak için sihirbazın son adımındaki QR kodu okutun. Adımları bilgisayarda sırayla görmek isterseniz bu
+depodaki **OtonomPanel-Kurulum.html** dosyasını indirip açın.
 Home Assistant Container ve Core kurulumları desteklenmez (uygulama mağazası gerekir).
 
 Gereksinim: Home Assistant 2025.12 ya da üstü, Home Assistant OS (uygulama mağazası olan kurulum). Supervised kurulumunu Home Assistant artık desteklemiyor.
