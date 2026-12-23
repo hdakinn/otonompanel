@@ -1,5 +1,67 @@
 # Değişiklikler / Changelog
 
+## 1.0.14 (23 Aralık 2026)
+### Yeni
+- Pro özellikleri bugün yalnız Pro lisansı olan evlerde çalışır; Pro henüz satışta değil.
+- **Erişim profilleri (Pro).** Misafirin ya da yardımcın QR kodu okutur, yalnız seçtiğin cihazları görür. Gün, saat, bitiş tarihi ve PIN koyabilirsin. Yalnız ev ağında çalışır.
+- **Bu cihaz hoparlör olsun (Pro).** Panelin açık olduğu tablet, telefon ya da bilgisayar, evindeki Music Assistant'ın hoparlörü olur. Kablolu ya da Bluetooth hoparlör bağlıysa ses ondan çıkar.
+- **Sesli duyuru (Pro).** Bir ekrandan yazdığın ya da seçtiğin cümle, evdeki, panelin açık olduğu öbür ekranlarda görünür ve okunur.
+- **Ekran tasarımı (Pro).** Her cihaz ayrı bir ekran gösterebilir: tablette başka, masaüstünde başka ana sayfa. Ayarlar → Ev ve odalar → "Ekran tasarımı"ndan yeni tasarım açılır ya da hazır olan seçilir. Seçim yapmayan cihazlar ortak tasarımda kalır.
+- **Müzik seç (Pro).** Radyo, çalma listesi, albüm ve şarkıyı panelde ara, uyumlu bir hoparlörde ya da bu cihazda çal. Music Assistant, Spotify, Sonos gibi Home Assistant'a eklediğin sistemlerle çalışır; arama, sistemin desteklediği yerde vardır. "Müzik" kartı kurulumu adım adım gösterir.
+- **3D ev (Pro)** artık "geliştirmede" değil.
+- **Kullanım koşulları yenilendi** (sürüm 2026-12-24.2): Ayarlar → Sürüm ve destek → Kullanım koşulları ve lisans.
+
+### Düzeltme
+- **Donmuş kamera görüntüsü.** Kameradan yeni kare gelmiyorsa kartta artık "Son görüntü" ve saati yazar; eski kare güncel sanılmaz.
+- **iPad ve iPhone'da kamera.** Kamera penceresini gün içinde defalarca açıp kapatmak paneli yavaşlatmaz.
+- **Kapak resmi.** Home Assistant'ın getiremediği kapak resminin yerinde yırtık resim değil simge durur.
+- **iPad'den destek.** Panelde hata kaydı olan iPad'den de destek isteği tanı bilgisiyle gönderilebilir.
+- **Garaj kapısı.** Home Assistant'ta sınıfı "panjur" görünen garaj kapısı ve bahçe kapısı da adından tanınır: açmak ikinci dokunuş ister, "Perdeleri aç"a kendiliğinden girmez.
+- **Mutfak zamanlayıcısı (Pro).** Bir ekranda "Tamam" deyince uyarı öbür ekranlarda da kapanır.
+- **Ayarlar'a geri dönüş.** Ayarlar'dan açılan pencerelerde "← Ayarlar" düğmesi var; kaldığın bölüme döner.
+
+*English:*
+
+### New
+- Pro features currently work only in homes with a Pro license; Pro is not on sale yet.
+- **Access profiles (Pro).** Your guest or helper scans a QR code and sees only the devices you chose. You can set days, times, an end date and a PIN. Works only on your home network.
+- **Use this device as a speaker (Pro).** The tablet, phone or computer showing the panel becomes a speaker of the Music Assistant in your home. If a wired or Bluetooth speaker is connected, the sound comes from it.
+- **Voice announcements (Pro).** A sentence you type or choose on one screen appears and is read aloud on the other screens where the panel is open.
+- **Screen design (Pro).** Each device can show its own screen: one home page on the tablet, another on the desktop. Create a new design or choose an existing one in Settings → Home and rooms → "Screen design". Devices without a choice keep the shared design.
+- **Choose music (Pro).** Search radio, playlists, albums and songs in the panel and play them on a compatible speaker or on this device. Works with systems you add to Home Assistant, such as Music Assistant, Spotify and Sonos; search is available where the system supports it. The "Music" card guides you through setup.
+- **3D home (Pro)** is no longer marked "in development".
+- **Terms of use updated** (version 2026-12-24.2): Settings → Version and support → Terms of use and license.
+
+### Fixed
+- **Frozen camera picture.** If no new frame arrives from the camera, the card now shows "Last image" with its time, so an old frame isn't mistaken for a current one.
+- **Cameras on iPad and iPhone.** Opening and closing the camera window many times a day no longer slows down the panel.
+- **Cover art.** When Home Assistant can't fetch the cover art, an icon is shown instead of a broken picture.
+- **Support from an iPad.** An iPad with error entries can now send a support request with diagnostics too.
+- **Garage door.** A garage door or gate that Home Assistant lists as a "shutter" is now recognized by its name: opening it asks for a second tap, and "Open covers" leaves it out by default.
+- **Kitchen timer (Pro).** Pressing "OK" on one screen also closes the alert on the others.
+- **Back to Settings.** Windows opened from Settings now have a "← Settings" button that returns to the section you were in.
+
+*Deutsch:*
+
+### Neu
+- Pro-Funktionen laufen derzeit nur in Haushalten mit Pro-Lizenz; Pro ist noch nicht erhältlich.
+- **Zugangsprofile (Pro).** Dein Gast oder deine Hilfe scannt einen QR-Code und sieht nur die Geräte, die du ausgewählt hast. Du kannst Tage, Uhrzeiten, ein Enddatum und eine PIN festlegen. Funktioniert nur im Heimnetz.
+- **Dieses Gerät als Lautsprecher (Pro).** Das Tablet, Telefon oder der Computer mit dem Panel wird zum Lautsprecher von Music Assistant in deinem Zuhause. Ist ein Kabel- oder Bluetooth-Lautsprecher verbunden, kommt der Ton von dort.
+- **Sprachdurchsagen (Pro).** Ein Satz, den du auf einem Bildschirm schreibst oder auswählst, erscheint auf den anderen Bildschirmen, auf denen das Panel geöffnet ist, und wird vorgelesen.
+- **Bildschirm-Design (Pro).** Jedes Gerät kann einen eigenen Bildschirm zeigen: eine Startseite auf dem Tablet, eine andere am Desktop. Unter Einstellungen → Zuhause und Räume → „Bildschirm-Design“ legst du ein neues Design an oder wählst ein vorhandenes. Geräte ohne eigene Wahl behalten das gemeinsame Design.
+- **Musik wählen (Pro).** Suche Radio, Playlists, Alben und Titel im Panel und spiele sie auf einem kompatiblen Lautsprecher oder diesem Gerät ab. Funktioniert mit Systemen, die du zu Home Assistant hinzufügst, etwa Music Assistant, Spotify und Sonos; die Suche gibt es, wo das System sie unterstützt. Die Karte „Musik“ führt durch die Einrichtung.
+- **3D-Zuhause (Pro)** ist nicht mehr als „in Entwicklung“ gekennzeichnet.
+- **Nutzungsbedingungen aktualisiert** (Version 2026-12-24.2): Einstellungen → Version und Support → Nutzungsbedingungen und Lizenz.
+
+### Behoben
+- **Eingefrorenes Kamerabild.** Kommt kein neues Bild von der Kamera, zeigt die Karte jetzt „Letztes Bild“ mit der Uhrzeit; ein altes Bild wird nicht mehr für ein aktuelles gehalten.
+- **Kameras auf iPad und iPhone.** Das Kamerafenster lässt sich am Tag beliebig oft öffnen und schließen, ohne dass das Panel langsamer wird.
+- **Coverbild.** Kann Home Assistant das Coverbild nicht laden, steht dort ein Symbol statt eines kaputten Bildes.
+- **Support vom iPad.** Auch ein iPad mit Fehlereinträgen kann jetzt eine Supportanfrage mit Diagnosedaten senden.
+- **Garagentor.** Ein Garagen- oder Hoftor, das Home Assistant als „Rollladen“ führt, wird jetzt am Namen erkannt: Öffnen braucht ein zweites Tippen, und „Rollos öffnen“ lässt es standardmäßig aus.
+- **Küchentimer (Pro).** Tippst du auf einem Bildschirm auf „OK“, schließt sich der Hinweis auch auf den anderen.
+- **Zurück zu den Einstellungen.** Fenster aus den Einstellungen haben jetzt eine „← Zurück“-Taste, die zum vorherigen Bereich führt.
+
 ## 1.0.13 (23 Aralık 2026)
 ### Güvenlik
 - **Duman, gaz, karbonmonoksit ve su kaçağı uyarısı Lite'ta.** Bu sensörlerden biri tetiklenince ekranda büyük bir uyarı kendiliğinden açılır; ekran koruyucu açıksa ekran da uyanır. Panelin uyarısı, dedektörün kendi alarmının yerini tutmaz.

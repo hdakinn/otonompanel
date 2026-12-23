@@ -4,7 +4,7 @@
 # homeassistant: en düşük HA sürümü. Panel yerleşimi ve lisansı HA'nın frontend/*_system_data komutlarıyla saklar;
 # bu komutlar HA 2025.12.0'da geldi (homeassistant/components/frontend/storage.py, 2025.11.0'da yok).
 name: OtonomPanel
-version: "1.0.13"
+version: "1.0.14"
 image: "ghcr.io/hdakinn/otonompanel"
 slug: otonompanel
 description: Self-configuring tablet dashboard (Lite free, Pro soon) · Tablet için kendiliğinden kurulan ev paneli
@@ -35,5 +35,7 @@ schema:
   ha_adresi: url
   gunluk_seviyesi: list(debug|info|warning|error)
 environment:
+  OTONOMPANEL_ERISIM: acik
   OTONOMPANEL_BAGLAN: acik
   OTONOMPANEL_CIHAZLAR: acik
+homeassistant_api: true

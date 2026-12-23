@@ -5,7 +5,7 @@
 ## English
 
 OtonomPanel scans your Home Assistant home and sets up a ready-to-use tablet dashboard. The dashboard runs in the tablet's browser. This app
-only serves the dashboard files and carries Home Assistant sign-in over to your tablets.
+serves the panel's files and the guest page of the access profiles you create, and carries Home Assistant sign-in over to your tablets.
 
 ### Requirements
 - Home Assistant **2025.12** or later (the dashboard stores its settings in Home Assistant's own storage).
@@ -57,7 +57,7 @@ automation templates, dashboard lock, and screensaver.
 **Pro** is not on sale yet. Once it launches, it will be unlocked with a license and include unlimited custom pages, a ready-made Media page, pages based on Home Assistant labels, energy flow, 7-day, 30-day and
 1-year graphs, live graphs, playing in another room, group volume, media shortcuts, sources shown on cards, dashboard
 automations, long press and double tap, conditional cards, extra themes, live weather backgrounds, screensaver
-customization, and per-tablet views.
+customization, per-device rooms and screen designs, 3D home, choosing music, using a device as a speaker, voice announcements, and access profiles.
 
 - **Smoke, gas, carbon monoxide, and water leak alert (Lite):** when a detector in Home Assistant triggers, a large alert opens by itself.
   It appears only while the dashboard is open and makes no sound. No window opens for a condition that was already active when the
@@ -101,7 +101,10 @@ customization, and per-tablet views.
 - Dashboard settings and the license are stored in Home Assistant's
   own storage.
 - Don't expose port 8098 to the internet (don't set up port forwarding). The app only forwards sign-in requests from the local network.
-- The app doesn't store passwords or keys. The tablet's session is kept in its browser and can be revoked from Home Assistant.
+- The app does not store your Home Assistant password or token. If you create an access profile, it keeps only a hash of the invitation code and the PIN in its own folder; these are also included in Home Assistant backups.
+- **Access profiles (Pro):** For access profiles, the app needs permission to connect to Home Assistant. Technically this permission can reach your whole home; the app uses it only for access profiles: it checks that the person changing the settings is an administrator and that Pro is active, reads the state and the Home Assistant registry entry of the devices you chose (if an entry is not found, it checks the entity list once) and carries out the actions you allowed. If you create no profiles, it never connects. The guest page is not encrypted on your home network; a separate guest Wi-Fi must be able to reach Home Assistant. Do not expose port 8098 to the internet.
+- **Using this device as a speaker (Pro):** The connection stays on your home network, but the identity of Music Assistant isn't verified separately; use this feature only on a network you trust.
+- The tablet's session is kept in its browser and can be revoked from Home Assistant.
 - The tablet's sign-in refreshes reach Home Assistant through the app, so the "last used" address in HA shows the app's
   internal address. If you use `login_attempts_threshold` (IP ban) in HA, the app stops forwarding for 15 minutes after
   5 failed attempts from the same tablet within 15 minutes.
@@ -141,7 +144,7 @@ OtonomPanel terms of use and Pro license: [otonomev.com/en/otonompanel/terms](ht
 ## Türkçe
 
 Home Assistant evinizi tarar, tablet için hazır bir panel kurar. Panel tabletin tarayıcısında çalışır; bu uygulama
-yalnızca panel dosyalarını sunar ve Home Assistant girişini tabletlere taşır.
+panel dosyalarını ve açtığın erişim profillerinin misafir sayfasını sunar, Home Assistant girişini tabletlere taşır.
 
 ### Gereksinimler
 - Home Assistant **2025.12** ya da üstü (panel ayarlarını Home Assistant'ın kendi deposunda saklar).
@@ -193,7 +196,7 @@ otomasyon şablonları, panel kilidi, ekran koruyucu.
 **Pro** henüz satışta değil; satışa çıktığında lisansla açılacak: sınırsız özel sayfa, hazır Medya sayfası, Home Assistant etiketiyle sayfa, enerji akışı, 7 gün, 30 gün ve
 1 yıl grafik, canlı grafik, başka odada çalma, grubun sesi, medya kısayolları, kartta görünen kaynaklar, panel
 otomasyonları, uzun basma ve çift dokunma, koşullu kart, ek temalar, canlı hava arka planı, ekran koruyucuyu
-özelleştirme, tablete özel görünüm.
+özelleştirme, cihaza özel odalar ve ekran tasarımı, 3D ev, müzik seçme, cihazı hoparlör yapma, sesli duyuru, erişim profilleri.
 
 - **Duman, gaz, karbonmonoksit ve su kaçağı uyarısı (Lite):** Home Assistant'taki dedektör algılayınca ekranda büyük bir uyarı
   kendiliğinden açılır. Yalnız panel açıkken çıkar ve ses çalmaz. Panel açıldığında ya da bağlantı geri geldiğinde zaten süren bir
@@ -234,7 +237,10 @@ otomasyonları, uzun basma ve çift dokunma, koşullu kart, ek temalar, canlı h
 - Panel ayarları ve lisans Home Assistant'ın
   kendi deposunda durur.
 - 8098 portunu internete açmayın (port yönlendirme yapmayın). Uygulama giriş isteklerini yalnızca yerel ağdan iletir.
-- Uygulama şifre ya da anahtar saklamaz; tabletin oturumu tarayıcısında durur ve Home Assistant'tan kapatılabilir.
+- Uygulama Home Assistant şifreni ya da anahtarını saklamaz. Erişim profili açarsan davet kodunun ve PIN'in yalnız özetini kendi klasöründe tutar; bunlar Home Assistant yedeğine de girer.
+- **Erişim profilleri (Pro):** Erişim profilleri için uygulama Home Assistant'a bağlanma izni ister. Bu izin teknik olarak evin tamamına erişebilir; uygulama onu yalnız erişim profilleri için kullanır: ayarı açanın yönetici olduğunu ve Pro lisansını denetler, seçtiğin cihazların durumunu ve Home Assistant'taki kaydını okur (kaydı bulunamayan bir cihaz için cihaz listesine bir kez bakar), izin verdiğin işlemleri yapar. Hiç profil açmazsan Home Assistant'a bağlanmaz. Misafir sayfası evin ağında şifresiz açılır; misafirlerin için ayrı bir Wi-Fi ağı kullanıyorsan bu ağın Home Assistant'a ulaşabilmesi gerekir. 8098 portunu internete açma.
+- **Bu cihazı hoparlör yapma (Pro):** Bağlantı evinin ağında kalır, ama Music Assistant'ın kimliği ayrıca doğrulanmaz; bu özelliği yalnız güvendiğin ağda kullan.
+- Tabletin oturumu tarayıcısında durur ve Home Assistant'tan kapatılabilir.
 - Tabletin giriş yenilemeleri Home Assistant'a uygulama üzerinden gider: HA'daki "son kullanım" adresi uygulamanın
   iç adresi görünür. HA'da `login_attempts_threshold` (IP engeli) kullanıyorsanız uygulama, aynı tabletten 15 dakikada
   5 başarısız denemeden sonra iletmeyi 15 dakika durdurur.
