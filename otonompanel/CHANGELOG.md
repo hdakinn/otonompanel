@@ -1,5 +1,46 @@
 # Değişiklikler / Changelog
 
+## 1.0.15 (25 Aralık 2026)
+### Düzeltme
+- **"← Ayarlar" düğmesi.** Ayarlar'dan açılan pencerede birkaç saniyeden uzun kalınca bu düğme ve tabletin Geri tuşu çalışmıyordu. Düzeldi.
+- **Bağlantı yokken eklenen cihaz.** Tablet uykudayken ya da Home Assistant yeniden başlarken eklenen cihaz, sayfa yenilenmeden panele gelmiyordu. Düzeldi.
+- **Kaybolan basışlar.** Düğmeye bastığın anda evden yeni bilgi gelirse basışın kaybolabiliyordu; artık kaybolmaz. Klima penceresinde art arda "−" ve "+"ya basınca hepsi sayılır. Medya sayfasında ses sürgüsü sürüklerken elinden kaçmaz, medya kartında açtığın kaynak listesi kendiliğinden kapanmaz.
+- **Harfli alarm kodu.** Kodunu yazarken alarmın durumu değişirse yazdıkların silinmez.
+- **Bilgisayarda sahneler.** Oda penceresinde odanın bütün sahneleri görünür; fareyle sağda kalanlara ulaşılamıyordu.
+- **Ekran tasarımı (Pro).** Kendi tasarımını gösteren cihazda ev notu, dil ve panel otomasyonları, aynı anda başka cihazda değiştirilirse eski hâline dönebiliyordu. Düzeldi. "Kurulumu yeniden başlat" artık yalnız o cihazın tasarımını değiştirir; yedek penceresi hangi tasarımın yedeklendiğini söyler.
+- **Sesli duyuru (Pro).** Duyuru okunurken bu cihazda çalan müzik kısılır, bitince eski hâline döner.
+- **Müzik seç (Pro).** Hoparlörler tam adıyla görünür. Music Assistant'ta çalacak yeri değiştirince araman yerinde kalır. Aynı adlı iki tablet birbirine karışmaz.
+- **Bu cihaz hoparlör olsun (Pro).** Ekran kapanıp açılınca, tarayıcı izin veriyorsa ses dokunmadan sürer.
+- **Hata kodları.** Bir sorunda kodun yanındaki "Ayrıntı", o kodun sitemizdeki anlatımını açar. Sayfa yalnız sen dokununca açılır.
+
+*English:*
+
+### Fixed
+- **"← Settings" button.** After a few seconds in a window opened from Settings, this button and the tablet's Back button stopped working. Fixed.
+- **Devices added while disconnected.** A device added while the tablet was asleep or Home Assistant was restarting didn't appear until the page was reloaded. Fixed.
+- **Lost presses.** If new information arrived from your home just as you pressed a button, the press could get lost. That no longer happens. Pressing "−" and "+" repeatedly in the climate window counts every press. On the Media page the volume slider no longer slips away while you drag it, and the source list you open on a media card no longer closes by itself.
+- **Alarm codes with letters.** If the alarm's state changes while you type your code, what you typed is no longer cleared.
+- **Scenes on a computer.** The room window shows all of the room's scenes. With a mouse, the ones on the right could not be reached.
+- **Screen design (Pro).** On a device showing its own design, the home note, language and panel automations could revert if another device changed them at the same time. Fixed. "Restart setup" now changes only that device's design, and the backup window tells you which design it covers.
+- **Voice announcements (Pro).** Music playing on this device gets quieter while an announcement is read, then returns to its volume.
+- **Choose music (Pro).** Speakers appear with their full name. In Music Assistant, your search stays in place when you change where to play. Two tablets with the same name are no longer mixed up.
+- **Use this device as a speaker (Pro).** After the screen turns off and on, sound continues without a tap if the browser allows it.
+- **Error codes.** When something goes wrong, "Details" next to the code opens its explanation on our website. The page opens only when you tap it.
+
+*Deutsch:*
+
+### Behoben
+- **Taste „← Zurück“.** Nach einigen Sekunden in einem aus den Einstellungen geöffneten Fenster reagierten diese Taste und die Zurück-Taste des Tablets nicht mehr. Behoben.
+- **Geräte, die ohne Verbindung hinzukamen.** Ein Gerät, das hinzugefügt wurde, während das Tablet schlief oder Home Assistant neu startete, erschien erst nach dem Neuladen der Seite. Behoben.
+- **Verlorene Tastendrücke.** Kam genau beim Drücken einer Schaltfläche eine neue Meldung aus deinem Zuhause, konnte der Druck verloren gehen. Das passiert nicht mehr. Mehrfaches Drücken von „−“ und „+“ im Klimafenster zählt jedes Mal. Auf der Medienseite springt der Lautstärkeregler beim Ziehen nicht mehr weg, und die geöffnete Quellenliste einer Medienkarte schließt sich nicht mehr von selbst.
+- **Alarmcode mit Buchstaben.** Ändert sich der Alarmzustand, während du deinen Code eingibst, bleibt die Eingabe erhalten.
+- **Szenen am Computer.** Das Raumfenster zeigt alle Szenen des Raums. Mit der Maus waren die rechts außen nicht erreichbar.
+- **Bildschirm-Design (Pro).** Auf einem Gerät mit eigenem Design konnten Hausnotiz, Sprache und Panel-Automationen zurückspringen, wenn ein anderes Gerät sie gleichzeitig änderte. Behoben. „Einrichtung neu starten“ ändert jetzt nur das Design dieses Geräts, und das Backup-Fenster zeigt, für welches Design es gilt.
+- **Sprachdurchsagen (Pro).** Musik auf diesem Gerät wird leiser, während eine Durchsage vorgelesen wird, und danach wieder lauter.
+- **Musik wählen (Pro).** Lautsprecher erscheinen mit vollem Namen. In Music Assistant bleibt deine Suche erhalten, wenn du den Wiedergabeort wechselst. Zwei Tablets mit demselben Namen werden nicht mehr verwechselt.
+- **Dieses Gerät als Lautsprecher (Pro).** Nach dem Aus- und Einschalten des Bildschirms läuft der Ton ohne Antippen weiter, wenn der Browser es erlaubt.
+- **Fehlercodes.** Bei einem Problem öffnet „Details“ neben dem Code die Erklärung auf unserer Website. Die Seite öffnet sich nur, wenn du sie antippst.
+
 ## 1.0.14 (23 Aralık 2026)
 ### Yeni
 - Pro özellikleri bugün yalnız Pro lisansı olan evlerde çalışır; Pro henüz satışta değil.
